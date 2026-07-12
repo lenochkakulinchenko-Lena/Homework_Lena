@@ -27,4 +27,4 @@ function checkProbabilityTheory(count) {
     console.log(`Відсоток парних до не парних: ${evenPercentage}% / ${oddPercentage}%`);
 }
 
-checkProbabilityTheory(1000); // Виклик функції з параметром 1000 для генерації 1000 випадкових чисел
+checkProbabilityTheory(100); // Виклик функції з параметром 1000 для генерації 1000 випадкових чисел
