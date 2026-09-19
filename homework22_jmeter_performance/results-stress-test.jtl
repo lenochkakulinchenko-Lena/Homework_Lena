@@ -1,0 +1,1551 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1789799739978,3,Debug Sampler,200,OK,Thread Group 1-1,text,true,,278,0,1,1,null,0,0,0
+1789799740079,36,GET All Characters,200,OK,Thread Group 1-1,text,true,,340,161,1,1,http://localhost:3001/characters,36,0,26
+1789799740116,4,POST Create Character,201,Created,Thread Group 1-1,text,true,,273,234,1,1,http://localhost:3001/character,4,0,0
+1789799740158,2,GET Character By Id,200,OK,Thread Group 1-1,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740161,3,PUT Update Character,200,OK,Thread Group 1-1,text,true,,276,243,1,1,http://localhost:3001/character/4,3,0,0
+1789799740165,3,DELETE Character,200,OK,Thread Group 1-1,text,true,,293,184,1,1,http://localhost:3001/character/4,3,0,0
+1789799740168,1,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799740169,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,346,0,1,1,null,0,0,0
+1789799740170,2,GET All Characters,200,OK,Thread Group 1-1,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740172,3,POST Create Character,201,Created,Thread Group 1-1,text,true,,277,238,1,1,http://localhost:3001/character,3,0,0
+1789799740176,2,GET Character By Id,200,OK,Thread Group 1-1,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740178,2,PUT Update Character,200,OK,Thread Group 1-1,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799740181,2,DELETE Character,200,OK,Thread Group 1-1,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740184,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,348,0,1,1,null,0,0,0
+1789799740185,2,GET All Characters,200,OK,Thread Group 1-1,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740187,2,POST Create Character,201,Created,Thread Group 1-1,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799740190,2,GET Character By Id,200,OK,Thread Group 1-1,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740193,2,PUT Update Character,200,OK,Thread Group 1-1,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799740195,2,DELETE Character,200,OK,Thread Group 1-1,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740198,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,344,0,1,1,null,0,0,0
+1789799740198,2,GET All Characters,200,OK,Thread Group 1-1,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740200,2,POST Create Character,201,Created,Thread Group 1-1,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799740203,2,GET Character By Id,200,OK,Thread Group 1-1,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740205,3,PUT Update Character,200,OK,Thread Group 1-1,text,true,,278,245,1,1,http://localhost:3001/character/4,3,0,0
+1789799740208,2,DELETE Character,200,OK,Thread Group 1-1,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740210,1,Debug Sampler,200,OK,Thread Group 1-1,text,true,,342,0,1,1,null,0,0,0
+1789799740211,1,GET All Characters,200,OK,Thread Group 1-1,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799740213,2,POST Create Character,201,Created,Thread Group 1-1,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799740216,2,GET Character By Id,200,OK,Thread Group 1-1,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740218,2,PUT Update Character,200,OK,Thread Group 1-1,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799740221,2,DELETE Character,200,OK,Thread Group 1-1,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740352,0,Debug Sampler,200,OK,Thread Group 1-2,text,true,,278,0,1,1,null,0,0,0
+1789799740353,3,GET All Characters,200,OK,Thread Group 1-2,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799740356,3,POST Create Character,201,Created,Thread Group 1-2,text,true,,273,234,1,1,http://localhost:3001/character,3,0,0
+1789799740359,2,GET Character By Id,200,OK,Thread Group 1-2,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740362,2,PUT Update Character,200,OK,Thread Group 1-2,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799740364,2,DELETE Character,200,OK,Thread Group 1-2,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740366,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1789799740367,0,Debug Sampler,200,OK,Thread Group 1-2,text,true,,346,0,1,1,null,0,0,0
+1789799740367,2,GET All Characters,200,OK,Thread Group 1-2,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740369,2,POST Create Character,201,Created,Thread Group 1-2,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799740372,2,GET Character By Id,200,OK,Thread Group 1-2,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740374,2,PUT Update Character,200,OK,Thread Group 1-2,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799740377,1,DELETE Character,200,OK,Thread Group 1-2,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799740379,0,Debug Sampler,200,OK,Thread Group 1-2,text,true,,348,0,1,1,null,0,0,0
+1789799740379,2,GET All Characters,200,OK,Thread Group 1-2,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740381,2,POST Create Character,201,Created,Thread Group 1-2,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799740384,2,GET Character By Id,200,OK,Thread Group 1-2,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740386,2,PUT Update Character,200,OK,Thread Group 1-2,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799740388,2,DELETE Character,200,OK,Thread Group 1-2,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740390,0,Debug Sampler,200,OK,Thread Group 1-2,text,true,,344,0,1,1,null,0,0,0
+1789799740391,1,GET All Characters,200,OK,Thread Group 1-2,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799740393,2,POST Create Character,201,Created,Thread Group 1-2,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799740395,2,GET Character By Id,200,OK,Thread Group 1-2,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740397,3,PUT Update Character,200,OK,Thread Group 1-2,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799740400,2,DELETE Character,200,OK,Thread Group 1-2,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740402,0,Debug Sampler,200,OK,Thread Group 1-2,text,true,,342,0,1,1,null,0,0,0
+1789799740402,2,GET All Characters,200,OK,Thread Group 1-2,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740404,2,POST Create Character,201,Created,Thread Group 1-2,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799740407,2,GET Character By Id,200,OK,Thread Group 1-2,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740409,2,PUT Update Character,200,OK,Thread Group 1-2,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799740411,2,DELETE Character,200,OK,Thread Group 1-2,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740749,0,Debug Sampler,200,OK,Thread Group 1-3,text,true,,278,0,1,1,null,0,0,0
+1789799740750,3,GET All Characters,200,OK,Thread Group 1-3,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740753,2,POST Create Character,201,Created,Thread Group 1-3,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799740755,2,GET Character By Id,200,OK,Thread Group 1-3,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740758,2,PUT Update Character,200,OK,Thread Group 1-3,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799740760,2,DELETE Character,200,OK,Thread Group 1-3,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740762,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799740762,0,Debug Sampler,200,OK,Thread Group 1-3,text,true,,346,0,1,1,null,0,0,0
+1789799740762,2,GET All Characters,200,OK,Thread Group 1-3,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740764,3,POST Create Character,201,Created,Thread Group 1-3,text,true,,277,238,1,1,http://localhost:3001/character,3,0,0
+1789799740768,1,GET Character By Id,200,OK,Thread Group 1-3,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799740770,1,PUT Update Character,200,OK,Thread Group 1-3,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799740772,2,DELETE Character,200,OK,Thread Group 1-3,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740774,0,Debug Sampler,200,OK,Thread Group 1-3,text,true,,348,0,1,1,null,0,0,0
+1789799740774,2,GET All Characters,200,OK,Thread Group 1-3,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740776,2,POST Create Character,201,Created,Thread Group 1-3,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799740779,2,GET Character By Id,200,OK,Thread Group 1-3,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740781,2,PUT Update Character,200,OK,Thread Group 1-3,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799740783,2,DELETE Character,200,OK,Thread Group 1-3,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740786,0,Debug Sampler,200,OK,Thread Group 1-3,text,true,,344,0,1,1,null,0,0,0
+1789799740786,2,GET All Characters,200,OK,Thread Group 1-3,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740788,2,POST Create Character,201,Created,Thread Group 1-3,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799740790,2,GET Character By Id,200,OK,Thread Group 1-3,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740793,2,PUT Update Character,200,OK,Thread Group 1-3,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799740795,2,DELETE Character,200,OK,Thread Group 1-3,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799740797,0,Debug Sampler,200,OK,Thread Group 1-3,text,true,,342,0,1,1,null,0,0,0
+1789799740798,2,GET All Characters,200,OK,Thread Group 1-3,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799740800,2,POST Create Character,201,Created,Thread Group 1-3,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799740802,2,GET Character By Id,200,OK,Thread Group 1-3,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799740804,2,PUT Update Character,200,OK,Thread Group 1-3,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799740806,3,DELETE Character,200,OK,Thread Group 1-3,text,true,,293,184,1,1,http://localhost:3001/character/4,3,0,0
+1789799741147,0,Debug Sampler,200,OK,Thread Group 1-4,text,true,,278,0,1,1,null,0,0,0
+1789799741148,4,GET All Characters,200,OK,Thread Group 1-4,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799741152,2,POST Create Character,201,Created,Thread Group 1-4,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799741155,2,GET Character By Id,200,OK,Thread Group 1-4,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741158,2,PUT Update Character,200,OK,Thread Group 1-4,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799741160,2,DELETE Character,200,OK,Thread Group 1-4,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741162,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799741162,1,Debug Sampler,200,OK,Thread Group 1-4,text,true,,346,0,1,1,null,0,0,0
+1789799741163,1,GET All Characters,200,OK,Thread Group 1-4,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799741165,2,POST Create Character,201,Created,Thread Group 1-4,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799741167,2,GET Character By Id,200,OK,Thread Group 1-4,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741169,3,PUT Update Character,200,OK,Thread Group 1-4,text,true,,280,247,1,1,http://localhost:3001/character/4,3,0,0
+1789799741172,2,DELETE Character,200,OK,Thread Group 1-4,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741174,1,Debug Sampler,200,OK,Thread Group 1-4,text,true,,348,0,1,1,null,0,0,0
+1789799741175,2,GET All Characters,200,OK,Thread Group 1-4,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741177,2,POST Create Character,201,Created,Thread Group 1-4,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799741180,1,GET Character By Id,200,OK,Thread Group 1-4,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741182,2,PUT Update Character,200,OK,Thread Group 1-4,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799741184,2,DELETE Character,200,OK,Thread Group 1-4,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741186,0,Debug Sampler,200,OK,Thread Group 1-4,text,true,,344,0,1,1,null,0,0,0
+1789799741186,2,GET All Characters,200,OK,Thread Group 1-4,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741189,2,POST Create Character,201,Created,Thread Group 1-4,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799741191,2,GET Character By Id,200,OK,Thread Group 1-4,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741193,2,PUT Update Character,200,OK,Thread Group 1-4,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799741196,2,DELETE Character,200,OK,Thread Group 1-4,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741198,0,Debug Sampler,200,OK,Thread Group 1-4,text,true,,342,0,1,1,null,0,0,0
+1789799741198,2,GET All Characters,200,OK,Thread Group 1-4,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741200,2,POST Create Character,201,Created,Thread Group 1-4,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799741203,1,GET Character By Id,200,OK,Thread Group 1-4,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741205,1,PUT Update Character,200,OK,Thread Group 1-4,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799741207,2,DELETE Character,200,OK,Thread Group 1-4,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799741547,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,278,0,1,1,null,0,0,0
+1789799741548,3,GET All Characters,200,OK,Thread Group 1-5,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799741552,1,POST Create Character,201,Created,Thread Group 1-5,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799741554,2,GET Character By Id,200,OK,Thread Group 1-5,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741556,2,PUT Update Character,200,OK,Thread Group 1-5,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799741558,2,DELETE Character,200,OK,Thread Group 1-5,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741560,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799741560,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,346,0,1,1,null,0,0,0
+1789799741561,1,GET All Characters,200,OK,Thread Group 1-5,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799741563,1,POST Create Character,201,Created,Thread Group 1-5,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799741565,2,GET Character By Id,200,OK,Thread Group 1-5,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741567,2,PUT Update Character,200,OK,Thread Group 1-5,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799741569,2,DELETE Character,200,OK,Thread Group 1-5,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741571,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,348,0,1,1,null,0,0,0
+1789799741571,2,GET All Characters,200,OK,Thread Group 1-5,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741573,2,POST Create Character,201,Created,Thread Group 1-5,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799741576,2,GET Character By Id,200,OK,Thread Group 1-5,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741578,2,PUT Update Character,200,OK,Thread Group 1-5,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799741580,2,DELETE Character,200,OK,Thread Group 1-5,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741582,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,344,0,1,1,null,0,0,0
+1789799741583,1,GET All Characters,200,OK,Thread Group 1-5,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799741585,1,POST Create Character,201,Created,Thread Group 1-5,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799741587,1,GET Character By Id,200,OK,Thread Group 1-5,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741589,1,PUT Update Character,200,OK,Thread Group 1-5,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799741591,1,DELETE Character,200,OK,Thread Group 1-5,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799741593,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,342,0,1,1,null,0,0,0
+1789799741593,1,GET All Characters,200,OK,Thread Group 1-5,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799741595,1,POST Create Character,201,Created,Thread Group 1-5,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799741597,1,GET Character By Id,200,OK,Thread Group 1-5,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741599,1,PUT Update Character,200,OK,Thread Group 1-5,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799741601,1,DELETE Character,200,OK,Thread Group 1-5,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799741947,0,Debug Sampler,200,OK,Thread Group 1-6,text,true,,278,0,1,1,null,0,0,0
+1789799741948,5,GET All Characters,200,OK,Thread Group 1-6,text,true,,340,161,1,1,http://localhost:3001/characters,5,0,1
+1789799741953,2,POST Create Character,201,Created,Thread Group 1-6,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799741956,2,GET Character By Id,200,OK,Thread Group 1-6,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741958,3,PUT Update Character,200,OK,Thread Group 1-6,text,true,,276,243,1,1,http://localhost:3001/character/4,3,0,0
+1789799741961,2,DELETE Character,200,OK,Thread Group 1-6,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741963,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799741963,0,Debug Sampler,200,OK,Thread Group 1-6,text,true,,346,0,1,1,null,0,0,0
+1789799741963,2,GET All Characters,200,OK,Thread Group 1-6,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741965,2,POST Create Character,201,Created,Thread Group 1-6,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799741968,2,GET Character By Id,200,OK,Thread Group 1-6,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799741970,2,PUT Update Character,200,OK,Thread Group 1-6,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799741972,2,DELETE Character,200,OK,Thread Group 1-6,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799741974,0,Debug Sampler,200,OK,Thread Group 1-6,text,true,,348,0,1,1,null,0,0,0
+1789799741974,2,GET All Characters,200,OK,Thread Group 1-6,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741976,2,POST Create Character,201,Created,Thread Group 1-6,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799741979,1,GET Character By Id,200,OK,Thread Group 1-6,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741980,2,PUT Update Character,200,OK,Thread Group 1-6,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799741983,1,DELETE Character,200,OK,Thread Group 1-6,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799741984,1,Debug Sampler,200,OK,Thread Group 1-6,text,true,,344,0,1,1,null,0,0,0
+1789799741985,1,GET All Characters,200,OK,Thread Group 1-6,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799741986,2,POST Create Character,201,Created,Thread Group 1-6,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799741989,1,GET Character By Id,200,OK,Thread Group 1-6,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799741991,1,PUT Update Character,200,OK,Thread Group 1-6,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799741993,1,DELETE Character,200,OK,Thread Group 1-6,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799741995,0,Debug Sampler,200,OK,Thread Group 1-6,text,true,,342,0,1,1,null,0,0,0
+1789799741995,2,GET All Characters,200,OK,Thread Group 1-6,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799741997,1,POST Create Character,201,Created,Thread Group 1-6,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799741999,1,GET Character By Id,200,OK,Thread Group 1-6,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799742001,3,PUT Update Character,200,OK,Thread Group 1-6,text,true,,276,243,1,1,http://localhost:3001/character/4,3,0,0
+1789799742004,2,DELETE Character,200,OK,Thread Group 1-6,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742345,1,Debug Sampler,200,OK,Thread Group 1-7,text,true,,278,0,1,1,null,0,0,0
+1789799742347,4,GET All Characters,200,OK,Thread Group 1-7,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,0
+1789799742351,2,POST Create Character,201,Created,Thread Group 1-7,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799742354,2,GET Character By Id,200,OK,Thread Group 1-7,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742356,3,PUT Update Character,200,OK,Thread Group 1-7,text,true,,276,243,1,1,http://localhost:3001/character/4,3,0,0
+1789799742359,2,DELETE Character,200,OK,Thread Group 1-7,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742361,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1789799742362,0,Debug Sampler,200,OK,Thread Group 1-7,text,true,,346,0,1,1,null,0,0,0
+1789799742362,2,GET All Characters,200,OK,Thread Group 1-7,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742364,2,POST Create Character,201,Created,Thread Group 1-7,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799742367,2,GET Character By Id,200,OK,Thread Group 1-7,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799742369,1,PUT Update Character,200,OK,Thread Group 1-7,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799742371,1,DELETE Character,200,OK,Thread Group 1-7,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799742373,0,Debug Sampler,200,OK,Thread Group 1-7,text,true,,348,0,1,1,null,0,0,0
+1789799742373,2,GET All Characters,200,OK,Thread Group 1-7,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742375,2,POST Create Character,201,Created,Thread Group 1-7,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799742377,2,GET Character By Id,200,OK,Thread Group 1-7,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742379,2,PUT Update Character,200,OK,Thread Group 1-7,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799742381,2,DELETE Character,200,OK,Thread Group 1-7,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742383,0,Debug Sampler,200,OK,Thread Group 1-7,text,true,,344,0,1,1,null,0,0,0
+1789799742383,2,GET All Characters,200,OK,Thread Group 1-7,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742385,2,POST Create Character,201,Created,Thread Group 1-7,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799742387,2,GET Character By Id,200,OK,Thread Group 1-7,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742389,2,PUT Update Character,200,OK,Thread Group 1-7,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799742391,2,DELETE Character,200,OK,Thread Group 1-7,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742394,0,Debug Sampler,200,OK,Thread Group 1-7,text,true,,342,0,1,1,null,0,0,0
+1789799742394,2,GET All Characters,200,OK,Thread Group 1-7,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742396,2,POST Create Character,201,Created,Thread Group 1-7,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799742399,1,GET Character By Id,200,OK,Thread Group 1-7,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799742400,2,PUT Update Character,200,OK,Thread Group 1-7,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799742403,1,DELETE Character,200,OK,Thread Group 1-7,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799742744,0,Debug Sampler,200,OK,Thread Group 1-8,text,true,,278,0,1,1,null,0,0,0
+1789799742745,4,GET All Characters,200,OK,Thread Group 1-8,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799742749,2,POST Create Character,201,Created,Thread Group 1-8,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799742751,2,GET Character By Id,200,OK,Thread Group 1-8,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742753,2,PUT Update Character,200,OK,Thread Group 1-8,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799742755,2,DELETE Character,200,OK,Thread Group 1-8,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742758,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799742758,0,Debug Sampler,200,OK,Thread Group 1-8,text,true,,346,0,1,1,null,0,0,0
+1789799742758,2,GET All Characters,200,OK,Thread Group 1-8,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742760,2,POST Create Character,201,Created,Thread Group 1-8,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799742763,1,GET Character By Id,200,OK,Thread Group 1-8,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799742765,2,PUT Update Character,200,OK,Thread Group 1-8,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799742767,2,DELETE Character,200,OK,Thread Group 1-8,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742769,0,Debug Sampler,200,OK,Thread Group 1-8,text,true,,348,0,1,1,null,0,0,0
+1789799742769,2,GET All Characters,200,OK,Thread Group 1-8,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742771,2,POST Create Character,201,Created,Thread Group 1-8,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799742774,2,GET Character By Id,200,OK,Thread Group 1-8,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742776,2,PUT Update Character,200,OK,Thread Group 1-8,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799742779,2,DELETE Character,200,OK,Thread Group 1-8,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799742781,0,Debug Sampler,200,OK,Thread Group 1-8,text,true,,344,0,1,1,null,0,0,0
+1789799742781,2,GET All Characters,200,OK,Thread Group 1-8,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799742783,2,POST Create Character,201,Created,Thread Group 1-8,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799742785,2,GET Character By Id,200,OK,Thread Group 1-8,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799742787,2,PUT Update Character,200,OK,Thread Group 1-8,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799742789,2,DELETE Character,200,OK,Thread Group 1-8,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799742791,0,Debug Sampler,200,OK,Thread Group 1-8,text,true,,342,0,1,1,null,0,0,0
+1789799742792,1,GET All Characters,200,OK,Thread Group 1-8,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799742794,1,POST Create Character,201,Created,Thread Group 1-8,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799742796,1,GET Character By Id,200,OK,Thread Group 1-8,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799742798,2,PUT Update Character,200,OK,Thread Group 1-8,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799742800,2,DELETE Character,200,OK,Thread Group 1-8,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743143,1,Debug Sampler,200,OK,Thread Group 1-9,text,true,,278,0,1,1,null,0,0,0
+1789799743144,4,GET All Characters,200,OK,Thread Group 1-9,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799743148,2,POST Create Character,201,Created,Thread Group 1-9,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799743151,2,GET Character By Id,200,OK,Thread Group 1-9,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743153,3,PUT Update Character,200,OK,Thread Group 1-9,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743156,2,DELETE Character,200,OK,Thread Group 1-9,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743158,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799743158,0,Debug Sampler,200,OK,Thread Group 1-9,text,true,,346,0,1,1,null,0,0,0
+1789799743158,2,GET All Characters,200,OK,Thread Group 1-9,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799743160,2,POST Create Character,201,Created,Thread Group 1-9,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799743162,2,GET Character By Id,200,OK,Thread Group 1-9,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743164,2,PUT Update Character,200,OK,Thread Group 1-9,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799743166,2,DELETE Character,200,OK,Thread Group 1-9,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799743168,0,Debug Sampler,200,OK,Thread Group 1-9,text,true,,348,0,1,1,null,0,0,0
+1789799743168,1,GET All Characters,200,OK,Thread Group 1-9,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743170,2,POST Create Character,201,Created,Thread Group 1-9,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799743172,2,GET Character By Id,200,OK,Thread Group 1-9,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743174,2,PUT Update Character,200,OK,Thread Group 1-9,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799743176,2,DELETE Character,200,OK,Thread Group 1-9,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743179,0,Debug Sampler,200,OK,Thread Group 1-9,text,true,,344,0,1,1,null,0,0,0
+1789799743179,1,GET All Characters,200,OK,Thread Group 1-9,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743180,2,POST Create Character,201,Created,Thread Group 1-9,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799743182,2,GET Character By Id,200,OK,Thread Group 1-9,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743184,2,PUT Update Character,200,OK,Thread Group 1-9,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799743186,2,DELETE Character,200,OK,Thread Group 1-9,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743188,0,Debug Sampler,200,OK,Thread Group 1-9,text,true,,342,0,1,1,null,0,0,0
+1789799743188,2,GET All Characters,200,OK,Thread Group 1-9,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799743190,2,POST Create Character,201,Created,Thread Group 1-9,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799743192,2,GET Character By Id,200,OK,Thread Group 1-9,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743194,2,PUT Update Character,200,OK,Thread Group 1-9,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743196,2,DELETE Character,200,OK,Thread Group 1-9,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743544,0,Debug Sampler,200,OK,Thread Group 1-10,text,true,,278,0,1,1,null,0,0,0
+1789799743545,3,GET All Characters,200,OK,Thread Group 1-10,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799743548,2,POST Create Character,201,Created,Thread Group 1-10,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799743550,2,GET Character By Id,200,OK,Thread Group 1-10,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799743552,2,PUT Update Character,200,OK,Thread Group 1-10,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743554,1,DELETE Character,200,OK,Thread Group 1-10,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799743556,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799743556,0,Debug Sampler,200,OK,Thread Group 1-10,text,true,,347,0,1,1,null,0,0,0
+1789799743556,2,GET All Characters,200,OK,Thread Group 1-10,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799743558,2,POST Create Character,201,Created,Thread Group 1-10,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799743560,3,GET Character By Id,200,OK,Thread Group 1-10,text,true,,272,162,1,1,http://localhost:3001/character/4,3,0,0
+1789799743563,2,PUT Update Character,200,OK,Thread Group 1-10,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799743565,1,DELETE Character,200,OK,Thread Group 1-10,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799743567,0,Debug Sampler,200,OK,Thread Group 1-10,text,true,,349,0,1,1,null,0,0,0
+1789799743567,1,GET All Characters,200,OK,Thread Group 1-10,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743568,2,POST Create Character,201,Created,Thread Group 1-10,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799743570,2,GET Character By Id,200,OK,Thread Group 1-10,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743572,2,PUT Update Character,200,OK,Thread Group 1-10,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799743574,2,DELETE Character,200,OK,Thread Group 1-10,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743576,0,Debug Sampler,200,OK,Thread Group 1-10,text,true,,345,0,1,1,null,0,0,0
+1789799743577,2,GET All Characters,200,OK,Thread Group 1-10,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799743579,2,POST Create Character,201,Created,Thread Group 1-10,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799743581,1,GET Character By Id,200,OK,Thread Group 1-10,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799743583,1,PUT Update Character,200,OK,Thread Group 1-10,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799743585,1,DELETE Character,200,OK,Thread Group 1-10,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799743586,1,Debug Sampler,200,OK,Thread Group 1-10,text,true,,343,0,1,1,null,0,0,0
+1789799743587,1,GET All Characters,200,OK,Thread Group 1-10,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743589,1,POST Create Character,201,Created,Thread Group 1-10,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799743591,1,GET Character By Id,200,OK,Thread Group 1-10,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799743592,2,PUT Update Character,200,OK,Thread Group 1-10,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743594,2,DELETE Character,200,OK,Thread Group 1-10,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743944,0,Debug Sampler,200,OK,Thread Group 1-11,text,true,,278,0,1,1,null,0,0,0
+1789799743945,4,GET All Characters,200,OK,Thread Group 1-11,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799743949,3,POST Create Character,201,Created,Thread Group 1-11,text,true,,273,234,1,1,http://localhost:3001/character,3,0,0
+1789799743952,2,GET Character By Id,200,OK,Thread Group 1-11,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743954,2,PUT Update Character,200,OK,Thread Group 1-11,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743956,2,DELETE Character,200,OK,Thread Group 1-11,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743958,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799743958,0,Debug Sampler,200,OK,Thread Group 1-11,text,true,,347,0,1,1,null,0,0,0
+1789799743959,1,GET All Characters,200,OK,Thread Group 1-11,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743961,2,POST Create Character,201,Created,Thread Group 1-11,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799743963,2,GET Character By Id,200,OK,Thread Group 1-11,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743965,2,PUT Update Character,200,OK,Thread Group 1-11,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799743968,1,DELETE Character,200,OK,Thread Group 1-11,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799743969,1,Debug Sampler,200,OK,Thread Group 1-11,text,true,,349,0,1,1,null,0,0,0
+1789799743970,1,GET All Characters,200,OK,Thread Group 1-11,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743972,1,POST Create Character,201,Created,Thread Group 1-11,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799743974,1,GET Character By Id,200,OK,Thread Group 1-11,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799743975,2,PUT Update Character,200,OK,Thread Group 1-11,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799743977,2,DELETE Character,200,OK,Thread Group 1-11,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743979,0,Debug Sampler,200,OK,Thread Group 1-11,text,true,,345,0,1,1,null,0,0,0
+1789799743979,2,GET All Characters,200,OK,Thread Group 1-11,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799743981,1,POST Create Character,201,Created,Thread Group 1-11,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799743983,1,GET Character By Id,200,OK,Thread Group 1-11,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799743985,1,PUT Update Character,200,OK,Thread Group 1-11,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799743986,2,DELETE Character,200,OK,Thread Group 1-11,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799743989,0,Debug Sampler,200,OK,Thread Group 1-11,text,true,,343,0,1,1,null,0,0,0
+1789799743989,1,GET All Characters,200,OK,Thread Group 1-11,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799743990,2,POST Create Character,201,Created,Thread Group 1-11,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799743992,2,GET Character By Id,200,OK,Thread Group 1-11,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799743994,2,PUT Update Character,200,OK,Thread Group 1-11,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799743996,2,DELETE Character,200,OK,Thread Group 1-11,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799744342,0,Debug Sampler,200,OK,Thread Group 1-12,text,true,,278,0,1,1,null,0,0,0
+1789799744343,3,GET All Characters,200,OK,Thread Group 1-12,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799744347,2,POST Create Character,201,Created,Thread Group 1-12,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799744350,3,GET Character By Id,200,OK,Thread Group 1-12,text,true,,268,162,1,1,http://localhost:3001/character/4,3,0,0
+1789799744353,2,PUT Update Character,200,OK,Thread Group 1-12,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799744356,2,DELETE Character,200,OK,Thread Group 1-12,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799744358,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799744358,0,Debug Sampler,200,OK,Thread Group 1-12,text,true,,347,0,1,1,null,0,0,0
+1789799744358,2,GET All Characters,200,OK,Thread Group 1-12,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799744360,2,POST Create Character,201,Created,Thread Group 1-12,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799744362,2,GET Character By Id,200,OK,Thread Group 1-12,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799744364,2,PUT Update Character,200,OK,Thread Group 1-12,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799744366,1,DELETE Character,200,OK,Thread Group 1-12,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799744368,0,Debug Sampler,200,OK,Thread Group 1-12,text,true,,349,0,1,1,null,0,0,0
+1789799744368,1,GET All Characters,200,OK,Thread Group 1-12,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799744369,2,POST Create Character,201,Created,Thread Group 1-12,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799744371,2,GET Character By Id,200,OK,Thread Group 1-12,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799744373,2,PUT Update Character,200,OK,Thread Group 1-12,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799744375,1,DELETE Character,200,OK,Thread Group 1-12,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799744377,0,Debug Sampler,200,OK,Thread Group 1-12,text,true,,345,0,1,1,null,0,0,0
+1789799744377,1,GET All Characters,200,OK,Thread Group 1-12,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799744379,1,POST Create Character,201,Created,Thread Group 1-12,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799744381,1,GET Character By Id,200,OK,Thread Group 1-12,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799744383,1,PUT Update Character,200,OK,Thread Group 1-12,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799744385,1,DELETE Character,200,OK,Thread Group 1-12,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799744387,0,Debug Sampler,200,OK,Thread Group 1-12,text,true,,343,0,1,1,null,0,0,0
+1789799744387,1,GET All Characters,200,OK,Thread Group 1-12,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799744389,1,POST Create Character,201,Created,Thread Group 1-12,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799744391,1,GET Character By Id,200,OK,Thread Group 1-12,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799744392,2,PUT Update Character,200,OK,Thread Group 1-12,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799744395,1,DELETE Character,200,OK,Thread Group 1-12,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799744743,0,Debug Sampler,200,OK,Thread Group 1-13,text,true,,278,0,1,1,null,0,0,0
+1789799744743,3,GET All Characters,200,OK,Thread Group 1-13,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799744747,2,POST Create Character,201,Created,Thread Group 1-13,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799744750,1,GET Character By Id,200,OK,Thread Group 1-13,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799744752,1,PUT Update Character,200,OK,Thread Group 1-13,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799744754,2,DELETE Character,200,OK,Thread Group 1-13,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799744756,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799744756,0,Debug Sampler,200,OK,Thread Group 1-13,text,true,,347,0,1,1,null,0,0,0
+1789799744756,2,GET All Characters,200,OK,Thread Group 1-13,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799744758,2,POST Create Character,201,Created,Thread Group 1-13,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799744761,2,GET Character By Id,200,OK,Thread Group 1-13,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799744763,2,PUT Update Character,200,OK,Thread Group 1-13,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799744765,2,DELETE Character,200,OK,Thread Group 1-13,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799744768,0,Debug Sampler,200,OK,Thread Group 1-13,text,true,,349,0,1,1,null,0,0,0
+1789799744768,2,GET All Characters,200,OK,Thread Group 1-13,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799744771,1,POST Create Character,201,Created,Thread Group 1-13,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799744773,1,GET Character By Id,200,OK,Thread Group 1-13,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799744775,1,PUT Update Character,200,OK,Thread Group 1-13,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799744776,2,DELETE Character,200,OK,Thread Group 1-13,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799744778,0,Debug Sampler,200,OK,Thread Group 1-13,text,true,,345,0,1,1,null,0,0,0
+1789799744778,2,GET All Characters,200,OK,Thread Group 1-13,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799744780,2,POST Create Character,201,Created,Thread Group 1-13,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799744782,2,GET Character By Id,200,OK,Thread Group 1-13,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799744784,1,PUT Update Character,200,OK,Thread Group 1-13,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799744786,2,DELETE Character,200,OK,Thread Group 1-13,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799744788,0,Debug Sampler,200,OK,Thread Group 1-13,text,true,,343,0,1,1,null,0,0,0
+1789799744788,2,GET All Characters,200,OK,Thread Group 1-13,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799744790,2,POST Create Character,201,Created,Thread Group 1-13,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799744792,1,GET Character By Id,200,OK,Thread Group 1-13,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799744794,1,PUT Update Character,200,OK,Thread Group 1-13,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799744795,2,DELETE Character,200,OK,Thread Group 1-13,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745142,0,Debug Sampler,200,OK,Thread Group 1-14,text,true,,278,0,1,1,null,0,0,0
+1789799745142,3,GET All Characters,200,OK,Thread Group 1-14,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799745146,2,POST Create Character,201,Created,Thread Group 1-14,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799745148,2,GET Character By Id,200,OK,Thread Group 1-14,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745150,2,PUT Update Character,200,OK,Thread Group 1-14,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799745152,2,DELETE Character,200,OK,Thread Group 1-14,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745154,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799745154,0,Debug Sampler,200,OK,Thread Group 1-14,text,true,,347,0,1,1,null,0,0,0
+1789799745154,2,GET All Characters,200,OK,Thread Group 1-14,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799745156,1,POST Create Character,201,Created,Thread Group 1-14,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799745158,1,GET Character By Id,200,OK,Thread Group 1-14,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745159,1,PUT Update Character,200,OK,Thread Group 1-14,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799745161,1,DELETE Character,200,OK,Thread Group 1-14,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745162,1,Debug Sampler,200,OK,Thread Group 1-14,text,true,,349,0,1,1,null,0,0,0
+1789799745163,1,GET All Characters,200,OK,Thread Group 1-14,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745165,1,POST Create Character,201,Created,Thread Group 1-14,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799745167,1,GET Character By Id,200,OK,Thread Group 1-14,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745168,2,PUT Update Character,200,OK,Thread Group 1-14,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799745170,2,DELETE Character,200,OK,Thread Group 1-14,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745172,0,Debug Sampler,200,OK,Thread Group 1-14,text,true,,345,0,1,1,null,0,0,0
+1789799745173,1,GET All Characters,200,OK,Thread Group 1-14,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745175,1,POST Create Character,201,Created,Thread Group 1-14,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799745177,1,GET Character By Id,200,OK,Thread Group 1-14,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745179,1,PUT Update Character,200,OK,Thread Group 1-14,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799745181,1,DELETE Character,200,OK,Thread Group 1-14,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745182,0,Debug Sampler,200,OK,Thread Group 1-14,text,true,,343,0,1,1,null,0,0,0
+1789799745183,1,GET All Characters,200,OK,Thread Group 1-14,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745184,2,POST Create Character,201,Created,Thread Group 1-14,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799745186,2,GET Character By Id,200,OK,Thread Group 1-14,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745188,2,PUT Update Character,200,OK,Thread Group 1-14,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799745190,1,DELETE Character,200,OK,Thread Group 1-14,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745542,0,Debug Sampler,200,OK,Thread Group 1-15,text,true,,278,0,1,1,null,0,0,0
+1789799745542,3,GET All Characters,200,OK,Thread Group 1-15,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799745546,1,POST Create Character,201,Created,Thread Group 1-15,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799745548,2,GET Character By Id,200,OK,Thread Group 1-15,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745550,2,PUT Update Character,200,OK,Thread Group 1-15,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799745552,2,DELETE Character,200,OK,Thread Group 1-15,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745554,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799745554,0,Debug Sampler,200,OK,Thread Group 1-15,text,true,,347,0,1,1,null,0,0,0
+1789799745554,2,GET All Characters,200,OK,Thread Group 1-15,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745556,1,POST Create Character,201,Created,Thread Group 1-15,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799745558,1,GET Character By Id,200,OK,Thread Group 1-15,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745559,2,PUT Update Character,200,OK,Thread Group 1-15,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799745561,1,DELETE Character,200,OK,Thread Group 1-15,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745562,0,Debug Sampler,200,OK,Thread Group 1-15,text,true,,349,0,1,1,null,0,0,0
+1789799745563,1,GET All Characters,200,OK,Thread Group 1-15,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745564,2,POST Create Character,201,Created,Thread Group 1-15,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799745567,1,GET Character By Id,200,OK,Thread Group 1-15,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745568,2,PUT Update Character,200,OK,Thread Group 1-15,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799745570,1,DELETE Character,200,OK,Thread Group 1-15,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745572,0,Debug Sampler,200,OK,Thread Group 1-15,text,true,,345,0,1,1,null,0,0,0
+1789799745572,1,GET All Characters,200,OK,Thread Group 1-15,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745574,1,POST Create Character,201,Created,Thread Group 1-15,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799745576,1,GET Character By Id,200,OK,Thread Group 1-15,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745577,2,PUT Update Character,200,OK,Thread Group 1-15,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799745579,2,DELETE Character,200,OK,Thread Group 1-15,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745581,0,Debug Sampler,200,OK,Thread Group 1-15,text,true,,343,0,1,1,null,0,0,0
+1789799745582,1,GET All Characters,200,OK,Thread Group 1-15,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745583,2,POST Create Character,201,Created,Thread Group 1-15,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799745585,2,GET Character By Id,200,OK,Thread Group 1-15,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745587,2,PUT Update Character,200,OK,Thread Group 1-15,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799745589,1,DELETE Character,200,OK,Thread Group 1-15,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745941,0,Debug Sampler,200,OK,Thread Group 1-16,text,true,,278,0,1,1,null,0,0,0
+1789799745941,4,GET All Characters,200,OK,Thread Group 1-16,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799745945,2,POST Create Character,201,Created,Thread Group 1-16,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799745948,2,GET Character By Id,200,OK,Thread Group 1-16,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745950,2,PUT Update Character,200,OK,Thread Group 1-16,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799745952,1,DELETE Character,200,OK,Thread Group 1-16,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745954,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799745954,0,Debug Sampler,200,OK,Thread Group 1-16,text,true,,347,0,1,1,null,0,0,0
+1789799745954,2,GET All Characters,200,OK,Thread Group 1-16,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799745956,2,POST Create Character,201,Created,Thread Group 1-16,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799745959,1,GET Character By Id,200,OK,Thread Group 1-16,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799745961,1,PUT Update Character,200,OK,Thread Group 1-16,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799745963,1,DELETE Character,200,OK,Thread Group 1-16,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799745965,0,Debug Sampler,200,OK,Thread Group 1-16,text,true,,349,0,1,1,null,0,0,0
+1789799745965,2,GET All Characters,200,OK,Thread Group 1-16,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745967,2,POST Create Character,201,Created,Thread Group 1-16,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799745969,2,GET Character By Id,200,OK,Thread Group 1-16,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745971,2,PUT Update Character,200,OK,Thread Group 1-16,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799745973,2,DELETE Character,200,OK,Thread Group 1-16,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745975,1,Debug Sampler,200,OK,Thread Group 1-16,text,true,,345,0,1,1,null,0,0,0
+1789799745976,1,GET All Characters,200,OK,Thread Group 1-16,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745977,2,POST Create Character,201,Created,Thread Group 1-16,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799745979,2,GET Character By Id,200,OK,Thread Group 1-16,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745981,2,PUT Update Character,200,OK,Thread Group 1-16,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799745983,2,DELETE Character,200,OK,Thread Group 1-16,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799745985,1,Debug Sampler,200,OK,Thread Group 1-16,text,true,,343,0,1,1,null,0,0,0
+1789799745986,1,GET All Characters,200,OK,Thread Group 1-16,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799745987,2,POST Create Character,201,Created,Thread Group 1-16,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799745989,2,GET Character By Id,200,OK,Thread Group 1-16,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799745991,2,PUT Update Character,200,OK,Thread Group 1-16,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799745993,2,DELETE Character,200,OK,Thread Group 1-16,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799746341,0,Debug Sampler,200,OK,Thread Group 1-17,text,true,,278,0,1,1,null,0,0,0
+1789799746341,3,GET All Characters,200,OK,Thread Group 1-17,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799746345,2,POST Create Character,201,Created,Thread Group 1-17,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799746347,2,GET Character By Id,200,OK,Thread Group 1-17,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746349,2,PUT Update Character,200,OK,Thread Group 1-17,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799746352,1,DELETE Character,200,OK,Thread Group 1-17,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746354,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799746354,0,Debug Sampler,200,OK,Thread Group 1-17,text,true,,347,0,1,1,null,0,0,0
+1789799746354,2,GET All Characters,200,OK,Thread Group 1-17,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799746356,2,POST Create Character,201,Created,Thread Group 1-17,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799746358,2,GET Character By Id,200,OK,Thread Group 1-17,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746360,2,PUT Update Character,200,OK,Thread Group 1-17,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799746363,1,DELETE Character,200,OK,Thread Group 1-17,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746365,0,Debug Sampler,200,OK,Thread Group 1-17,text,true,,349,0,1,1,null,0,0,0
+1789799746365,2,GET All Characters,200,OK,Thread Group 1-17,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799746367,2,POST Create Character,201,Created,Thread Group 1-17,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799746369,2,GET Character By Id,200,OK,Thread Group 1-17,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746371,2,PUT Update Character,200,OK,Thread Group 1-17,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799746373,1,DELETE Character,200,OK,Thread Group 1-17,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746375,0,Debug Sampler,200,OK,Thread Group 1-17,text,true,,345,0,1,1,null,0,0,0
+1789799746375,1,GET All Characters,200,OK,Thread Group 1-17,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799746377,1,POST Create Character,201,Created,Thread Group 1-17,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799746379,1,GET Character By Id,200,OK,Thread Group 1-17,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799746381,1,PUT Update Character,200,OK,Thread Group 1-17,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799746383,1,DELETE Character,200,OK,Thread Group 1-17,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746385,0,Debug Sampler,200,OK,Thread Group 1-17,text,true,,343,0,1,1,null,0,0,0
+1789799746385,1,GET All Characters,200,OK,Thread Group 1-17,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799746387,1,POST Create Character,201,Created,Thread Group 1-17,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799746388,2,GET Character By Id,200,OK,Thread Group 1-17,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746390,1,PUT Update Character,200,OK,Thread Group 1-17,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799746391,2,DELETE Character,200,OK,Thread Group 1-17,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799746739,1,Debug Sampler,200,OK,Thread Group 1-18,text,true,,278,0,1,1,null,0,0,0
+1789799746740,4,GET All Characters,200,OK,Thread Group 1-18,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799746744,3,POST Create Character,201,Created,Thread Group 1-18,text,true,,273,234,1,1,http://localhost:3001/character,3,0,0
+1789799746747,2,GET Character By Id,200,OK,Thread Group 1-18,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746750,2,PUT Update Character,200,OK,Thread Group 1-18,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799746752,1,DELETE Character,200,OK,Thread Group 1-18,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746753,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1789799746754,0,Debug Sampler,200,OK,Thread Group 1-18,text,true,,347,0,1,1,null,0,0,0
+1789799746754,1,GET All Characters,200,OK,Thread Group 1-18,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799746756,1,POST Create Character,201,Created,Thread Group 1-18,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799746757,2,GET Character By Id,200,OK,Thread Group 1-18,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799746759,2,PUT Update Character,200,OK,Thread Group 1-18,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799746761,1,DELETE Character,200,OK,Thread Group 1-18,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746762,0,Debug Sampler,200,OK,Thread Group 1-18,text,true,,349,0,1,1,null,0,0,0
+1789799746762,2,GET All Characters,200,OK,Thread Group 1-18,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799746765,2,POST Create Character,201,Created,Thread Group 1-18,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799746768,1,GET Character By Id,200,OK,Thread Group 1-18,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799746769,2,PUT Update Character,200,OK,Thread Group 1-18,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799746771,1,DELETE Character,200,OK,Thread Group 1-18,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799746773,0,Debug Sampler,200,OK,Thread Group 1-18,text,true,,345,0,1,1,null,0,0,0
+1789799746773,1,GET All Characters,200,OK,Thread Group 1-18,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799746774,2,POST Create Character,201,Created,Thread Group 1-18,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799746776,1,GET Character By Id,200,OK,Thread Group 1-18,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799746778,1,PUT Update Character,200,OK,Thread Group 1-18,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799746779,2,DELETE Character,200,OK,Thread Group 1-18,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799746781,0,Debug Sampler,200,OK,Thread Group 1-18,text,true,,343,0,1,1,null,0,0,0
+1789799746782,1,GET All Characters,200,OK,Thread Group 1-18,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799746784,1,POST Create Character,201,Created,Thread Group 1-18,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799746786,1,GET Character By Id,200,OK,Thread Group 1-18,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799746788,1,PUT Update Character,200,OK,Thread Group 1-18,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799746789,2,DELETE Character,200,OK,Thread Group 1-18,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747139,0,Debug Sampler,200,OK,Thread Group 1-19,text,true,,278,0,1,1,null,0,0,0
+1789799747140,3,GET All Characters,200,OK,Thread Group 1-19,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799747143,2,POST Create Character,201,Created,Thread Group 1-19,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799747145,2,GET Character By Id,200,OK,Thread Group 1-19,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747148,1,PUT Update Character,200,OK,Thread Group 1-19,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799747149,2,DELETE Character,200,OK,Thread Group 1-19,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747151,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799747151,0,Debug Sampler,200,OK,Thread Group 1-19,text,true,,347,0,1,1,null,0,0,0
+1789799747152,1,GET All Characters,200,OK,Thread Group 1-19,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747153,2,POST Create Character,201,Created,Thread Group 1-19,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799747155,2,GET Character By Id,200,OK,Thread Group 1-19,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747157,2,PUT Update Character,200,OK,Thread Group 1-19,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799747159,2,DELETE Character,200,OK,Thread Group 1-19,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747161,0,Debug Sampler,200,OK,Thread Group 1-19,text,true,,349,0,1,1,null,0,0,0
+1789799747161,2,GET All Characters,200,OK,Thread Group 1-19,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799747163,2,POST Create Character,201,Created,Thread Group 1-19,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799747165,2,GET Character By Id,200,OK,Thread Group 1-19,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747167,2,PUT Update Character,200,OK,Thread Group 1-19,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799747169,1,DELETE Character,200,OK,Thread Group 1-19,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799747171,0,Debug Sampler,200,OK,Thread Group 1-19,text,true,,345,0,1,1,null,0,0,0
+1789799747171,1,GET All Characters,200,OK,Thread Group 1-19,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747173,1,POST Create Character,201,Created,Thread Group 1-19,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799747175,1,GET Character By Id,200,OK,Thread Group 1-19,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747176,2,PUT Update Character,200,OK,Thread Group 1-19,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799747178,2,DELETE Character,200,OK,Thread Group 1-19,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747180,0,Debug Sampler,200,OK,Thread Group 1-19,text,true,,343,0,1,1,null,0,0,0
+1789799747180,2,GET All Characters,200,OK,Thread Group 1-19,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799747182,2,POST Create Character,201,Created,Thread Group 1-19,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799747185,1,GET Character By Id,200,OK,Thread Group 1-19,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747186,2,PUT Update Character,200,OK,Thread Group 1-19,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799747188,2,DELETE Character,200,OK,Thread Group 1-19,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747539,0,Debug Sampler,200,OK,Thread Group 1-20,text,true,,278,0,1,1,null,0,0,0
+1789799747540,3,GET All Characters,200,OK,Thread Group 1-20,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799747543,2,POST Create Character,201,Created,Thread Group 1-20,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799747545,2,GET Character By Id,200,OK,Thread Group 1-20,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747547,2,PUT Update Character,200,OK,Thread Group 1-20,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799747549,2,DELETE Character,200,OK,Thread Group 1-20,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747551,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799747551,0,Debug Sampler,200,OK,Thread Group 1-20,text,true,,347,0,1,1,null,0,0,0
+1789799747552,1,GET All Characters,200,OK,Thread Group 1-20,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747553,2,POST Create Character,201,Created,Thread Group 1-20,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799747555,1,GET Character By Id,200,OK,Thread Group 1-20,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747557,1,PUT Update Character,200,OK,Thread Group 1-20,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799747558,2,DELETE Character,200,OK,Thread Group 1-20,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747560,0,Debug Sampler,200,OK,Thread Group 1-20,text,true,,349,0,1,1,null,0,0,0
+1789799747561,1,GET All Characters,200,OK,Thread Group 1-20,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747562,2,POST Create Character,201,Created,Thread Group 1-20,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799747564,2,GET Character By Id,200,OK,Thread Group 1-20,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747566,2,PUT Update Character,200,OK,Thread Group 1-20,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799747568,2,DELETE Character,200,OK,Thread Group 1-20,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747570,0,Debug Sampler,200,OK,Thread Group 1-20,text,true,,345,0,1,1,null,0,0,0
+1789799747570,1,GET All Characters,200,OK,Thread Group 1-20,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747572,1,POST Create Character,201,Created,Thread Group 1-20,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799747574,1,GET Character By Id,200,OK,Thread Group 1-20,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747576,1,PUT Update Character,200,OK,Thread Group 1-20,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799747578,1,DELETE Character,200,OK,Thread Group 1-20,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799747579,0,Debug Sampler,200,OK,Thread Group 1-20,text,true,,343,0,1,1,null,0,0,0
+1789799747579,2,GET All Characters,200,OK,Thread Group 1-20,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799747581,2,POST Create Character,201,Created,Thread Group 1-20,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799747583,2,GET Character By Id,200,OK,Thread Group 1-20,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747585,2,PUT Update Character,200,OK,Thread Group 1-20,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799747587,2,DELETE Character,200,OK,Thread Group 1-20,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747938,0,Debug Sampler,200,OK,Thread Group 1-21,text,true,,278,0,1,1,null,0,0,0
+1789799747939,3,GET All Characters,200,OK,Thread Group 1-21,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799747942,2,POST Create Character,201,Created,Thread Group 1-21,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799747944,2,GET Character By Id,200,OK,Thread Group 1-21,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747946,2,PUT Update Character,200,OK,Thread Group 1-21,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799747948,1,DELETE Character,200,OK,Thread Group 1-21,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799747949,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1789799747950,0,Debug Sampler,200,OK,Thread Group 1-21,text,true,,347,0,1,1,null,0,0,0
+1789799747950,1,GET All Characters,200,OK,Thread Group 1-21,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747951,2,POST Create Character,201,Created,Thread Group 1-21,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799747953,1,GET Character By Id,200,OK,Thread Group 1-21,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747955,1,PUT Update Character,200,OK,Thread Group 1-21,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799747956,2,DELETE Character,200,OK,Thread Group 1-21,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747958,0,Debug Sampler,200,OK,Thread Group 1-21,text,true,,349,0,1,1,null,0,0,0
+1789799747958,2,GET All Characters,200,OK,Thread Group 1-21,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799747960,3,POST Create Character,201,Created,Thread Group 1-21,text,true,,279,240,1,1,http://localhost:3001/character,3,0,0
+1789799747963,2,GET Character By Id,200,OK,Thread Group 1-21,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747965,2,PUT Update Character,200,OK,Thread Group 1-21,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799747967,2,DELETE Character,200,OK,Thread Group 1-21,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799747969,0,Debug Sampler,200,OK,Thread Group 1-21,text,true,,345,0,1,1,null,0,0,0
+1789799747970,1,GET All Characters,200,OK,Thread Group 1-21,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747972,1,POST Create Character,201,Created,Thread Group 1-21,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799747974,1,GET Character By Id,200,OK,Thread Group 1-21,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799747975,1,PUT Update Character,200,OK,Thread Group 1-21,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799747977,1,DELETE Character,200,OK,Thread Group 1-21,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799747978,0,Debug Sampler,200,OK,Thread Group 1-21,text,true,,343,0,1,1,null,0,0,0
+1789799747978,1,GET All Characters,200,OK,Thread Group 1-21,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799747980,1,POST Create Character,201,Created,Thread Group 1-21,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799747981,2,GET Character By Id,200,OK,Thread Group 1-21,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799747983,2,PUT Update Character,200,OK,Thread Group 1-21,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799747985,2,DELETE Character,200,OK,Thread Group 1-21,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748338,0,Debug Sampler,200,OK,Thread Group 1-22,text,true,,277,0,1,1,null,0,0,0
+1789799748338,3,GET All Characters,200,OK,Thread Group 1-22,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799748342,1,POST Create Character,201,Created,Thread Group 1-22,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799748344,1,GET Character By Id,200,OK,Thread Group 1-22,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799748346,1,PUT Update Character,200,OK,Thread Group 1-22,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799748348,1,DELETE Character,200,OK,Thread Group 1-22,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799748349,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799748350,0,Debug Sampler,200,OK,Thread Group 1-22,text,true,,346,0,1,1,null,0,0,0
+1789799748350,1,GET All Characters,200,OK,Thread Group 1-22,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799748351,2,POST Create Character,201,Created,Thread Group 1-22,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799748353,2,GET Character By Id,200,OK,Thread Group 1-22,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799748355,2,PUT Update Character,200,OK,Thread Group 1-22,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799748357,1,DELETE Character,200,OK,Thread Group 1-22,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799748358,0,Debug Sampler,200,OK,Thread Group 1-22,text,true,,348,0,1,1,null,0,0,0
+1789799748359,1,GET All Characters,200,OK,Thread Group 1-22,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799748360,2,POST Create Character,201,Created,Thread Group 1-22,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799748362,2,GET Character By Id,200,OK,Thread Group 1-22,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799748364,1,PUT Update Character,200,OK,Thread Group 1-22,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799748366,1,DELETE Character,200,OK,Thread Group 1-22,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799748368,0,Debug Sampler,200,OK,Thread Group 1-22,text,true,,344,0,1,1,null,0,0,0
+1789799748368,1,GET All Characters,200,OK,Thread Group 1-22,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799748369,2,POST Create Character,201,Created,Thread Group 1-22,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799748371,2,GET Character By Id,200,OK,Thread Group 1-22,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799748373,1,PUT Update Character,200,OK,Thread Group 1-22,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799748374,2,DELETE Character,200,OK,Thread Group 1-22,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748376,0,Debug Sampler,200,OK,Thread Group 1-22,text,true,,342,0,1,1,null,0,0,0
+1789799748376,2,GET All Characters,200,OK,Thread Group 1-22,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799748378,2,POST Create Character,201,Created,Thread Group 1-22,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799748380,1,GET Character By Id,200,OK,Thread Group 1-22,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799748381,2,PUT Update Character,200,OK,Thread Group 1-22,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799748383,2,DELETE Character,200,OK,Thread Group 1-22,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748737,0,Debug Sampler,200,OK,Thread Group 1-23,text,true,,277,0,1,1,null,0,0,0
+1789799748738,2,GET All Characters,200,OK,Thread Group 1-23,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799748741,1,POST Create Character,201,Created,Thread Group 1-23,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799748743,1,GET Character By Id,200,OK,Thread Group 1-23,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799748745,1,PUT Update Character,200,OK,Thread Group 1-23,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799748747,1,DELETE Character,200,OK,Thread Group 1-23,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799748748,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799748749,0,Debug Sampler,200,OK,Thread Group 1-23,text,true,,346,0,1,1,null,0,0,0
+1789799748749,2,GET All Characters,200,OK,Thread Group 1-23,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799748751,2,POST Create Character,201,Created,Thread Group 1-23,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799748753,2,GET Character By Id,200,OK,Thread Group 1-23,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799748755,2,PUT Update Character,200,OK,Thread Group 1-23,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799748757,2,DELETE Character,200,OK,Thread Group 1-23,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748759,0,Debug Sampler,200,OK,Thread Group 1-23,text,true,,348,0,1,1,null,0,0,0
+1789799748759,2,GET All Characters,200,OK,Thread Group 1-23,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799748761,2,POST Create Character,201,Created,Thread Group 1-23,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799748763,2,GET Character By Id,200,OK,Thread Group 1-23,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799748765,2,PUT Update Character,200,OK,Thread Group 1-23,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799748767,2,DELETE Character,200,OK,Thread Group 1-23,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748769,0,Debug Sampler,200,OK,Thread Group 1-23,text,true,,344,0,1,1,null,0,0,0
+1789799748769,2,GET All Characters,200,OK,Thread Group 1-23,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799748771,1,POST Create Character,201,Created,Thread Group 1-23,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799748773,1,GET Character By Id,200,OK,Thread Group 1-23,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799748774,2,PUT Update Character,200,OK,Thread Group 1-23,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799748776,2,DELETE Character,200,OK,Thread Group 1-23,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799748778,0,Debug Sampler,200,OK,Thread Group 1-23,text,true,,342,0,1,1,null,0,0,0
+1789799748778,1,GET All Characters,200,OK,Thread Group 1-23,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799748780,1,POST Create Character,201,Created,Thread Group 1-23,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799748782,1,GET Character By Id,200,OK,Thread Group 1-23,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799748783,2,PUT Update Character,200,OK,Thread Group 1-23,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799748785,2,DELETE Character,200,OK,Thread Group 1-23,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749136,0,Debug Sampler,200,OK,Thread Group 1-24,text,true,,278,0,1,1,null,0,0,0
+1789799749136,3,GET All Characters,200,OK,Thread Group 1-24,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799749139,2,POST Create Character,201,Created,Thread Group 1-24,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799749142,1,GET Character By Id,200,OK,Thread Group 1-24,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749144,2,PUT Update Character,200,OK,Thread Group 1-24,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799749147,2,DELETE Character,200,OK,Thread Group 1-24,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749149,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799749149,0,Debug Sampler,200,OK,Thread Group 1-24,text,true,,347,0,1,1,null,0,0,0
+1789799749149,2,GET All Characters,200,OK,Thread Group 1-24,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749152,1,POST Create Character,201,Created,Thread Group 1-24,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799749154,1,GET Character By Id,200,OK,Thread Group 1-24,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749155,2,PUT Update Character,200,OK,Thread Group 1-24,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799749157,1,DELETE Character,200,OK,Thread Group 1-24,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799749158,0,Debug Sampler,200,OK,Thread Group 1-24,text,true,,349,0,1,1,null,0,0,0
+1789799749159,1,GET All Characters,200,OK,Thread Group 1-24,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749160,2,POST Create Character,201,Created,Thread Group 1-24,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799749162,2,GET Character By Id,200,OK,Thread Group 1-24,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799749164,1,PUT Update Character,200,OK,Thread Group 1-24,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799749166,1,DELETE Character,200,OK,Thread Group 1-24,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799749167,0,Debug Sampler,200,OK,Thread Group 1-24,text,true,,345,0,1,1,null,0,0,0
+1789799749168,1,GET All Characters,200,OK,Thread Group 1-24,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749169,2,POST Create Character,201,Created,Thread Group 1-24,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799749171,1,GET Character By Id,200,OK,Thread Group 1-24,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749172,2,PUT Update Character,200,OK,Thread Group 1-24,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799749174,1,DELETE Character,200,OK,Thread Group 1-24,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799749176,0,Debug Sampler,200,OK,Thread Group 1-24,text,true,,343,0,1,1,null,0,0,0
+1789799749176,1,GET All Characters,200,OK,Thread Group 1-24,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749177,2,POST Create Character,201,Created,Thread Group 1-24,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799749179,2,GET Character By Id,200,OK,Thread Group 1-24,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799749181,1,PUT Update Character,200,OK,Thread Group 1-24,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799749183,1,DELETE Character,200,OK,Thread Group 1-24,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799749536,0,Debug Sampler,200,OK,Thread Group 1-25,text,true,,277,0,1,1,null,0,0,0
+1789799749536,3,GET All Characters,200,OK,Thread Group 1-25,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799749539,2,POST Create Character,201,Created,Thread Group 1-25,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799749541,2,GET Character By Id,200,OK,Thread Group 1-25,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799749543,1,PUT Update Character,200,OK,Thread Group 1-25,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799749544,2,DELETE Character,200,OK,Thread Group 1-25,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749546,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799749546,0,Debug Sampler,200,OK,Thread Group 1-25,text,true,,346,0,1,1,null,0,0,0
+1789799749546,2,GET All Characters,200,OK,Thread Group 1-25,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749548,2,POST Create Character,201,Created,Thread Group 1-25,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799749550,1,GET Character By Id,200,OK,Thread Group 1-25,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749552,1,PUT Update Character,200,OK,Thread Group 1-25,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799749553,2,DELETE Character,200,OK,Thread Group 1-25,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749555,0,Debug Sampler,200,OK,Thread Group 1-25,text,true,,348,0,1,1,null,0,0,0
+1789799749555,1,GET All Characters,200,OK,Thread Group 1-25,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749557,1,POST Create Character,201,Created,Thread Group 1-25,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799749558,2,GET Character By Id,200,OK,Thread Group 1-25,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799749560,1,PUT Update Character,200,OK,Thread Group 1-25,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799749561,2,DELETE Character,200,OK,Thread Group 1-25,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749563,0,Debug Sampler,200,OK,Thread Group 1-25,text,true,,344,0,1,1,null,0,0,0
+1789799749563,2,GET All Characters,200,OK,Thread Group 1-25,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749565,1,POST Create Character,201,Created,Thread Group 1-25,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799749567,1,GET Character By Id,200,OK,Thread Group 1-25,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749569,1,PUT Update Character,200,OK,Thread Group 1-25,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799749570,2,DELETE Character,200,OK,Thread Group 1-25,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749572,3,Debug Sampler,200,OK,Thread Group 1-25,text,true,,342,0,1,1,null,0,0,0
+1789799749575,1,GET All Characters,200,OK,Thread Group 1-25,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749577,1,POST Create Character,201,Created,Thread Group 1-25,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799749579,1,GET Character By Id,200,OK,Thread Group 1-25,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749580,2,PUT Update Character,200,OK,Thread Group 1-25,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799749582,2,DELETE Character,200,OK,Thread Group 1-25,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749935,0,Debug Sampler,200,OK,Thread Group 1-26,text,true,,277,0,1,1,null,0,0,0
+1789799749936,3,GET All Characters,200,OK,Thread Group 1-26,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799749939,2,POST Create Character,201,Created,Thread Group 1-26,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799749942,1,GET Character By Id,200,OK,Thread Group 1-26,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749944,2,PUT Update Character,200,OK,Thread Group 1-26,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799749946,2,DELETE Character,200,OK,Thread Group 1-26,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749948,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799749948,1,Debug Sampler,200,OK,Thread Group 1-26,text,true,,346,0,1,1,null,0,0,0
+1789799749949,2,GET All Characters,200,OK,Thread Group 1-26,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749951,2,POST Create Character,201,Created,Thread Group 1-26,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799749954,1,GET Character By Id,200,OK,Thread Group 1-26,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749955,2,PUT Update Character,200,OK,Thread Group 1-26,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799749957,2,DELETE Character,200,OK,Thread Group 1-26,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799749960,0,Debug Sampler,200,OK,Thread Group 1-26,text,true,,348,0,1,1,null,0,0,0
+1789799749960,2,GET All Characters,200,OK,Thread Group 1-26,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749962,2,POST Create Character,201,Created,Thread Group 1-26,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799749964,1,GET Character By Id,200,OK,Thread Group 1-26,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749966,1,PUT Update Character,200,OK,Thread Group 1-26,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799749967,3,DELETE Character,200,OK,Thread Group 1-26,text,true,,293,184,1,1,http://localhost:3001/character/4,3,0,0
+1789799749970,0,Debug Sampler,200,OK,Thread Group 1-26,text,true,,344,0,1,1,null,0,0,0
+1789799749970,2,GET All Characters,200,OK,Thread Group 1-26,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799749972,2,POST Create Character,201,Created,Thread Group 1-26,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799749974,2,GET Character By Id,200,OK,Thread Group 1-26,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799749976,1,PUT Update Character,200,OK,Thread Group 1-26,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799749978,1,DELETE Character,200,OK,Thread Group 1-26,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799749980,0,Debug Sampler,200,OK,Thread Group 1-26,text,true,,342,0,1,1,null,0,0,0
+1789799749980,1,GET All Characters,200,OK,Thread Group 1-26,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799749981,2,POST Create Character,201,Created,Thread Group 1-26,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799749983,1,GET Character By Id,200,OK,Thread Group 1-26,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799749984,2,PUT Update Character,200,OK,Thread Group 1-26,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799749986,2,DELETE Character,200,OK,Thread Group 1-26,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750345,0,Debug Sampler,200,OK,Thread Group 1-27,text,true,,278,0,1,1,null,0,0,0
+1789799750345,5,GET All Characters,200,OK,Thread Group 1-27,text,true,,340,161,1,1,http://localhost:3001/characters,5,0,1
+1789799750350,2,POST Create Character,201,Created,Thread Group 1-27,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799750353,2,GET Character By Id,200,OK,Thread Group 1-27,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750355,3,PUT Update Character,200,OK,Thread Group 1-27,text,true,,276,243,1,1,http://localhost:3001/character/4,3,0,0
+1789799750358,2,DELETE Character,200,OK,Thread Group 1-27,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750360,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799750360,0,Debug Sampler,200,OK,Thread Group 1-27,text,true,,347,0,1,1,null,0,0,0
+1789799750360,2,GET All Characters,200,OK,Thread Group 1-27,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799750362,2,POST Create Character,201,Created,Thread Group 1-27,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799750364,2,GET Character By Id,200,OK,Thread Group 1-27,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750366,1,PUT Update Character,200,OK,Thread Group 1-27,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799750368,1,DELETE Character,200,OK,Thread Group 1-27,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799750370,0,Debug Sampler,200,OK,Thread Group 1-27,text,true,,349,0,1,1,null,0,0,0
+1789799750370,1,GET All Characters,200,OK,Thread Group 1-27,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799750372,1,POST Create Character,201,Created,Thread Group 1-27,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799750373,2,GET Character By Id,200,OK,Thread Group 1-27,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750375,2,PUT Update Character,200,OK,Thread Group 1-27,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799750377,2,DELETE Character,200,OK,Thread Group 1-27,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750379,0,Debug Sampler,200,OK,Thread Group 1-27,text,true,,345,0,1,1,null,0,0,0
+1789799750379,1,GET All Characters,200,OK,Thread Group 1-27,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799750381,1,POST Create Character,201,Created,Thread Group 1-27,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799750383,1,GET Character By Id,200,OK,Thread Group 1-27,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799750384,2,PUT Update Character,200,OK,Thread Group 1-27,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799750386,2,DELETE Character,200,OK,Thread Group 1-27,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750388,0,Debug Sampler,200,OK,Thread Group 1-27,text,true,,343,0,1,1,null,0,0,0
+1789799750388,2,GET All Characters,200,OK,Thread Group 1-27,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799750390,2,POST Create Character,201,Created,Thread Group 1-27,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799750392,1,GET Character By Id,200,OK,Thread Group 1-27,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799750394,1,PUT Update Character,200,OK,Thread Group 1-27,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799750395,2,DELETE Character,200,OK,Thread Group 1-27,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750748,0,Debug Sampler,200,OK,Thread Group 1-28,text,true,,278,0,1,1,null,0,0,0
+1789799750749,3,GET All Characters,200,OK,Thread Group 1-28,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799750752,2,POST Create Character,201,Created,Thread Group 1-28,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799750754,2,GET Character By Id,200,OK,Thread Group 1-28,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750756,2,PUT Update Character,200,OK,Thread Group 1-28,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799750758,2,DELETE Character,200,OK,Thread Group 1-28,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750760,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799750760,0,Debug Sampler,200,OK,Thread Group 1-28,text,true,,347,0,1,1,null,0,0,0
+1789799750760,2,GET All Characters,200,OK,Thread Group 1-28,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799750762,2,POST Create Character,201,Created,Thread Group 1-28,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799750765,2,GET Character By Id,200,OK,Thread Group 1-28,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750767,2,PUT Update Character,200,OK,Thread Group 1-28,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799750769,2,DELETE Character,200,OK,Thread Group 1-28,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750771,0,Debug Sampler,200,OK,Thread Group 1-28,text,true,,349,0,1,1,null,0,0,0
+1789799750771,1,GET All Characters,200,OK,Thread Group 1-28,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799750773,1,POST Create Character,201,Created,Thread Group 1-28,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799750775,1,GET Character By Id,200,OK,Thread Group 1-28,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799750776,2,PUT Update Character,200,OK,Thread Group 1-28,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799750778,2,DELETE Character,200,OK,Thread Group 1-28,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799750780,0,Debug Sampler,200,OK,Thread Group 1-28,text,true,,345,0,1,1,null,0,0,0
+1789799750780,2,GET All Characters,200,OK,Thread Group 1-28,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799750782,2,POST Create Character,201,Created,Thread Group 1-28,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799750784,1,GET Character By Id,200,OK,Thread Group 1-28,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799750786,1,PUT Update Character,200,OK,Thread Group 1-28,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799750788,1,DELETE Character,200,OK,Thread Group 1-28,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799750789,0,Debug Sampler,200,OK,Thread Group 1-28,text,true,,343,0,1,1,null,0,0,0
+1789799750790,1,GET All Characters,200,OK,Thread Group 1-28,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799750791,2,POST Create Character,201,Created,Thread Group 1-28,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799750793,2,GET Character By Id,200,OK,Thread Group 1-28,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799750795,2,PUT Update Character,200,OK,Thread Group 1-28,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799750797,1,DELETE Character,200,OK,Thread Group 1-28,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799751133,0,Debug Sampler,200,OK,Thread Group 1-29,text,true,,278,0,1,1,null,0,0,0
+1789799751133,3,GET All Characters,200,OK,Thread Group 1-29,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799751137,2,POST Create Character,201,Created,Thread Group 1-29,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799751139,2,GET Character By Id,200,OK,Thread Group 1-29,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751141,2,PUT Update Character,200,OK,Thread Group 1-29,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799751143,2,DELETE Character,200,OK,Thread Group 1-29,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751145,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799751145,0,Debug Sampler,200,OK,Thread Group 1-29,text,true,,347,0,1,1,null,0,0,0
+1789799751145,2,GET All Characters,200,OK,Thread Group 1-29,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751147,1,POST Create Character,201,Created,Thread Group 1-29,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799751149,1,GET Character By Id,200,OK,Thread Group 1-29,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751151,1,PUT Update Character,200,OK,Thread Group 1-29,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799751153,1,DELETE Character,200,OK,Thread Group 1-29,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799751154,1,Debug Sampler,200,OK,Thread Group 1-29,text,true,,349,0,1,1,null,0,0,0
+1789799751155,1,GET All Characters,200,OK,Thread Group 1-29,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751156,2,POST Create Character,201,Created,Thread Group 1-29,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799751158,2,GET Character By Id,200,OK,Thread Group 1-29,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751160,1,PUT Update Character,200,OK,Thread Group 1-29,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799751161,2,DELETE Character,200,OK,Thread Group 1-29,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751163,0,Debug Sampler,200,OK,Thread Group 1-29,text,true,,345,0,1,1,null,0,0,0
+1789799751164,1,GET All Characters,200,OK,Thread Group 1-29,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751165,1,POST Create Character,201,Created,Thread Group 1-29,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799751167,1,GET Character By Id,200,OK,Thread Group 1-29,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751168,2,PUT Update Character,200,OK,Thread Group 1-29,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799751170,2,DELETE Character,200,OK,Thread Group 1-29,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751172,0,Debug Sampler,200,OK,Thread Group 1-29,text,true,,343,0,1,1,null,0,0,0
+1789799751172,1,GET All Characters,200,OK,Thread Group 1-29,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751173,2,POST Create Character,201,Created,Thread Group 1-29,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799751175,2,GET Character By Id,200,OK,Thread Group 1-29,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751177,1,PUT Update Character,200,OK,Thread Group 1-29,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799751179,1,DELETE Character,200,OK,Thread Group 1-29,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799751532,0,Debug Sampler,200,OK,Thread Group 1-30,text,true,,277,0,1,1,null,0,0,0
+1789799751533,3,GET All Characters,200,OK,Thread Group 1-30,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799751537,2,POST Create Character,201,Created,Thread Group 1-30,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799751539,2,GET Character By Id,200,OK,Thread Group 1-30,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751541,2,PUT Update Character,200,OK,Thread Group 1-30,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799751543,2,DELETE Character,200,OK,Thread Group 1-30,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751545,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799751545,0,Debug Sampler,200,OK,Thread Group 1-30,text,true,,346,0,1,1,null,0,0,0
+1789799751545,2,GET All Characters,200,OK,Thread Group 1-30,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799751547,1,POST Create Character,201,Created,Thread Group 1-30,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799751549,2,GET Character By Id,200,OK,Thread Group 1-30,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751551,2,PUT Update Character,200,OK,Thread Group 1-30,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799751553,2,DELETE Character,200,OK,Thread Group 1-30,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751555,0,Debug Sampler,200,OK,Thread Group 1-30,text,true,,348,0,1,1,null,0,0,0
+1789799751555,2,GET All Characters,200,OK,Thread Group 1-30,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799751557,2,POST Create Character,201,Created,Thread Group 1-30,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799751559,2,GET Character By Id,200,OK,Thread Group 1-30,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751561,2,PUT Update Character,200,OK,Thread Group 1-30,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799751563,2,DELETE Character,200,OK,Thread Group 1-30,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751565,0,Debug Sampler,200,OK,Thread Group 1-30,text,true,,344,0,1,1,null,0,0,0
+1789799751565,2,GET All Characters,200,OK,Thread Group 1-30,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799751567,2,POST Create Character,201,Created,Thread Group 1-30,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799751569,2,GET Character By Id,200,OK,Thread Group 1-30,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751571,2,PUT Update Character,200,OK,Thread Group 1-30,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799751573,1,DELETE Character,200,OK,Thread Group 1-30,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799751575,0,Debug Sampler,200,OK,Thread Group 1-30,text,true,,342,0,1,1,null,0,0,0
+1789799751575,1,GET All Characters,200,OK,Thread Group 1-30,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751577,1,POST Create Character,201,Created,Thread Group 1-30,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799751579,1,GET Character By Id,200,OK,Thread Group 1-30,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751580,2,PUT Update Character,200,OK,Thread Group 1-30,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799751582,2,DELETE Character,200,OK,Thread Group 1-30,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751933,0,Debug Sampler,200,OK,Thread Group 1-31,text,true,,278,0,1,1,null,0,0,0
+1789799751933,4,GET All Characters,200,OK,Thread Group 1-31,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799751937,2,POST Create Character,201,Created,Thread Group 1-31,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799751940,2,GET Character By Id,200,OK,Thread Group 1-31,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751942,2,PUT Update Character,200,OK,Thread Group 1-31,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799751944,2,DELETE Character,200,OK,Thread Group 1-31,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751946,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,1,0
+1789799751947,0,Debug Sampler,200,OK,Thread Group 1-31,text,true,,347,0,1,1,null,0,0,0
+1789799751947,2,GET All Characters,200,OK,Thread Group 1-31,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799751949,2,POST Create Character,201,Created,Thread Group 1-31,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799751951,1,GET Character By Id,200,OK,Thread Group 1-31,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751952,2,PUT Update Character,200,OK,Thread Group 1-31,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799751954,2,DELETE Character,200,OK,Thread Group 1-31,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751956,0,Debug Sampler,200,OK,Thread Group 1-31,text,true,,349,0,1,1,null,0,0,0
+1789799751956,1,GET All Characters,200,OK,Thread Group 1-31,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751957,2,POST Create Character,201,Created,Thread Group 1-31,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799751959,1,GET Character By Id,200,OK,Thread Group 1-31,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751960,2,PUT Update Character,200,OK,Thread Group 1-31,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799751962,2,DELETE Character,200,OK,Thread Group 1-31,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751964,0,Debug Sampler,200,OK,Thread Group 1-31,text,true,,345,0,1,1,null,0,0,0
+1789799751964,1,GET All Characters,200,OK,Thread Group 1-31,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799751965,2,POST Create Character,201,Created,Thread Group 1-31,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799751967,2,GET Character By Id,200,OK,Thread Group 1-31,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799751969,2,PUT Update Character,200,OK,Thread Group 1-31,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799751971,2,DELETE Character,200,OK,Thread Group 1-31,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799751973,0,Debug Sampler,200,OK,Thread Group 1-31,text,true,,343,0,1,1,null,0,0,0
+1789799751973,2,GET All Characters,200,OK,Thread Group 1-31,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799751975,2,POST Create Character,201,Created,Thread Group 1-31,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799751978,1,GET Character By Id,200,OK,Thread Group 1-31,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799751979,2,PUT Update Character,200,OK,Thread Group 1-31,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799751981,2,DELETE Character,200,OK,Thread Group 1-31,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752332,0,Debug Sampler,200,OK,Thread Group 1-32,text,true,,278,0,1,1,null,0,0,0
+1789799752333,4,GET All Characters,200,OK,Thread Group 1-32,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,0
+1789799752337,2,POST Create Character,201,Created,Thread Group 1-32,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799752339,2,GET Character By Id,200,OK,Thread Group 1-32,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752342,2,PUT Update Character,200,OK,Thread Group 1-32,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799752344,2,DELETE Character,200,OK,Thread Group 1-32,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752346,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799752346,0,Debug Sampler,200,OK,Thread Group 1-32,text,true,,347,0,1,1,null,0,0,0
+1789799752346,2,GET All Characters,200,OK,Thread Group 1-32,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799752349,2,POST Create Character,201,Created,Thread Group 1-32,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799752351,2,GET Character By Id,200,OK,Thread Group 1-32,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752353,2,PUT Update Character,200,OK,Thread Group 1-32,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799752355,1,DELETE Character,200,OK,Thread Group 1-32,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799752357,0,Debug Sampler,200,OK,Thread Group 1-32,text,true,,349,0,1,1,null,0,0,0
+1789799752357,1,GET All Characters,200,OK,Thread Group 1-32,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799752358,2,POST Create Character,201,Created,Thread Group 1-32,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799752360,2,GET Character By Id,200,OK,Thread Group 1-32,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752362,2,PUT Update Character,200,OK,Thread Group 1-32,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799752364,1,DELETE Character,200,OK,Thread Group 1-32,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799752366,0,Debug Sampler,200,OK,Thread Group 1-32,text,true,,345,0,1,1,null,0,0,0
+1789799752366,1,GET All Characters,200,OK,Thread Group 1-32,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799752367,2,POST Create Character,201,Created,Thread Group 1-32,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799752369,2,GET Character By Id,200,OK,Thread Group 1-32,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752371,2,PUT Update Character,200,OK,Thread Group 1-32,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799752373,2,DELETE Character,200,OK,Thread Group 1-32,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752375,0,Debug Sampler,200,OK,Thread Group 1-32,text,true,,343,0,1,1,null,0,0,0
+1789799752375,3,GET All Characters,200,OK,Thread Group 1-32,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799752378,6,POST Create Character,201,Created,Thread Group 1-32,text,true,,273,234,1,1,http://localhost:3001/character,6,0,0
+1789799752384,1,GET Character By Id,200,OK,Thread Group 1-32,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799752386,1,PUT Update Character,200,OK,Thread Group 1-32,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799752388,1,DELETE Character,200,OK,Thread Group 1-32,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799752730,0,Debug Sampler,200,OK,Thread Group 1-33,text,true,,278,0,1,1,null,0,0,0
+1789799752731,3,GET All Characters,200,OK,Thread Group 1-33,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799752734,2,POST Create Character,201,Created,Thread Group 1-33,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799752736,2,GET Character By Id,200,OK,Thread Group 1-33,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752738,2,PUT Update Character,200,OK,Thread Group 1-33,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799752740,2,DELETE Character,200,OK,Thread Group 1-33,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752742,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799752742,0,Debug Sampler,200,OK,Thread Group 1-33,text,true,,347,0,1,1,null,0,0,0
+1789799752742,2,GET All Characters,200,OK,Thread Group 1-33,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799752744,2,POST Create Character,201,Created,Thread Group 1-33,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799752747,2,GET Character By Id,200,OK,Thread Group 1-33,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752749,2,PUT Update Character,200,OK,Thread Group 1-33,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799752751,2,DELETE Character,200,OK,Thread Group 1-33,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752753,0,Debug Sampler,200,OK,Thread Group 1-33,text,true,,349,0,1,1,null,0,0,0
+1789799752753,2,GET All Characters,200,OK,Thread Group 1-33,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799752755,1,POST Create Character,201,Created,Thread Group 1-33,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799752757,1,GET Character By Id,200,OK,Thread Group 1-33,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799752758,2,PUT Update Character,200,OK,Thread Group 1-33,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799752760,2,DELETE Character,200,OK,Thread Group 1-33,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752762,0,Debug Sampler,200,OK,Thread Group 1-33,text,true,,345,0,1,1,null,0,0,0
+1789799752762,2,GET All Characters,200,OK,Thread Group 1-33,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799752764,2,POST Create Character,201,Created,Thread Group 1-33,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799752766,2,GET Character By Id,200,OK,Thread Group 1-33,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799752768,2,PUT Update Character,200,OK,Thread Group 1-33,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799752770,2,DELETE Character,200,OK,Thread Group 1-33,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799752772,0,Debug Sampler,200,OK,Thread Group 1-33,text,true,,343,0,1,1,null,0,0,0
+1789799752772,2,GET All Characters,200,OK,Thread Group 1-33,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799752775,1,POST Create Character,201,Created,Thread Group 1-33,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799752777,1,GET Character By Id,200,OK,Thread Group 1-33,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799752779,2,PUT Update Character,200,OK,Thread Group 1-33,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799752781,2,DELETE Character,200,OK,Thread Group 1-33,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753131,0,Debug Sampler,200,OK,Thread Group 1-34,text,true,,276,0,1,1,null,0,0,0
+1789799753132,3,GET All Characters,200,OK,Thread Group 1-34,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799753135,2,POST Create Character,201,Created,Thread Group 1-34,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799753137,2,GET Character By Id,200,OK,Thread Group 1-34,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753139,2,PUT Update Character,200,OK,Thread Group 1-34,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799753141,2,DELETE Character,200,OK,Thread Group 1-34,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753143,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799753143,0,Debug Sampler,200,OK,Thread Group 1-34,text,true,,345,0,1,1,null,0,0,0
+1789799753143,2,GET All Characters,200,OK,Thread Group 1-34,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753145,2,POST Create Character,201,Created,Thread Group 1-34,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799753147,2,GET Character By Id,200,OK,Thread Group 1-34,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753149,2,PUT Update Character,200,OK,Thread Group 1-34,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799753151,2,DELETE Character,200,OK,Thread Group 1-34,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753153,0,Debug Sampler,200,OK,Thread Group 1-34,text,true,,347,0,1,1,null,0,0,0
+1789799753153,1,GET All Characters,200,OK,Thread Group 1-34,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799753155,1,POST Create Character,201,Created,Thread Group 1-34,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799753157,1,GET Character By Id,200,OK,Thread Group 1-34,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753158,2,PUT Update Character,200,OK,Thread Group 1-34,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799753160,2,DELETE Character,200,OK,Thread Group 1-34,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753162,0,Debug Sampler,200,OK,Thread Group 1-34,text,true,,343,0,1,1,null,0,0,0
+1789799753162,2,GET All Characters,200,OK,Thread Group 1-34,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753164,1,POST Create Character,201,Created,Thread Group 1-34,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799753166,1,GET Character By Id,200,OK,Thread Group 1-34,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753167,2,PUT Update Character,200,OK,Thread Group 1-34,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799753169,2,DELETE Character,200,OK,Thread Group 1-34,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753171,0,Debug Sampler,200,OK,Thread Group 1-34,text,true,,341,0,1,1,null,0,0,0
+1789799753171,2,GET All Characters,200,OK,Thread Group 1-34,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753173,2,POST Create Character,201,Created,Thread Group 1-34,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799753175,1,GET Character By Id,200,OK,Thread Group 1-34,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753177,1,PUT Update Character,200,OK,Thread Group 1-34,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799753178,2,DELETE Character,200,OK,Thread Group 1-34,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753532,0,Debug Sampler,200,OK,Thread Group 1-35,text,true,,278,0,1,1,null,0,0,0
+1789799753533,4,GET All Characters,200,OK,Thread Group 1-35,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799753537,3,POST Create Character,201,Created,Thread Group 1-35,text,true,,273,234,1,1,http://localhost:3001/character,3,0,0
+1789799753540,2,GET Character By Id,200,OK,Thread Group 1-35,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753542,2,PUT Update Character,200,OK,Thread Group 1-35,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799753544,2,DELETE Character,200,OK,Thread Group 1-35,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753546,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799753546,0,Debug Sampler,200,OK,Thread Group 1-35,text,true,,347,0,1,1,null,0,0,0
+1789799753546,2,GET All Characters,200,OK,Thread Group 1-35,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753549,2,POST Create Character,201,Created,Thread Group 1-35,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799753551,2,GET Character By Id,200,OK,Thread Group 1-35,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753553,2,PUT Update Character,200,OK,Thread Group 1-35,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799753555,2,DELETE Character,200,OK,Thread Group 1-35,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753557,0,Debug Sampler,200,OK,Thread Group 1-35,text,true,,349,0,1,1,null,0,0,0
+1789799753557,2,GET All Characters,200,OK,Thread Group 1-35,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753559,1,POST Create Character,201,Created,Thread Group 1-35,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799753560,2,GET Character By Id,200,OK,Thread Group 1-35,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753562,1,PUT Update Character,200,OK,Thread Group 1-35,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799753563,2,DELETE Character,200,OK,Thread Group 1-35,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799753565,0,Debug Sampler,200,OK,Thread Group 1-35,text,true,,345,0,1,1,null,0,0,0
+1789799753565,1,GET All Characters,200,OK,Thread Group 1-35,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799753566,2,POST Create Character,201,Created,Thread Group 1-35,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799753568,1,GET Character By Id,200,OK,Thread Group 1-35,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753569,2,PUT Update Character,200,OK,Thread Group 1-35,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799753571,1,DELETE Character,200,OK,Thread Group 1-35,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753572,0,Debug Sampler,200,OK,Thread Group 1-35,text,true,,343,0,1,1,null,0,0,0
+1789799753572,2,GET All Characters,200,OK,Thread Group 1-35,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753574,1,POST Create Character,201,Created,Thread Group 1-35,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799753576,1,GET Character By Id,200,OK,Thread Group 1-35,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753577,2,PUT Update Character,200,OK,Thread Group 1-35,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799753579,1,DELETE Character,200,OK,Thread Group 1-35,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753931,0,Debug Sampler,200,OK,Thread Group 1-36,text,true,,278,0,1,1,null,0,0,0
+1789799753931,4,GET All Characters,200,OK,Thread Group 1-36,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799753935,2,POST Create Character,201,Created,Thread Group 1-36,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799753938,1,GET Character By Id,200,OK,Thread Group 1-36,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753940,2,PUT Update Character,200,OK,Thread Group 1-36,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799753942,1,DELETE Character,200,OK,Thread Group 1-36,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753944,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799753944,0,Debug Sampler,200,OK,Thread Group 1-36,text,true,,347,0,1,1,null,0,0,0
+1789799753944,1,GET All Characters,200,OK,Thread Group 1-36,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799753945,2,POST Create Character,201,Created,Thread Group 1-36,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799753947,2,GET Character By Id,200,OK,Thread Group 1-36,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753949,1,PUT Update Character,200,OK,Thread Group 1-36,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799753951,1,DELETE Character,200,OK,Thread Group 1-36,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753952,0,Debug Sampler,200,OK,Thread Group 1-36,text,true,,349,0,1,1,null,0,0,0
+1789799753952,2,GET All Characters,200,OK,Thread Group 1-36,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753954,1,POST Create Character,201,Created,Thread Group 1-36,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799753956,1,GET Character By Id,200,OK,Thread Group 1-36,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799753957,2,PUT Update Character,200,OK,Thread Group 1-36,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799753959,1,DELETE Character,200,OK,Thread Group 1-36,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753961,0,Debug Sampler,200,OK,Thread Group 1-36,text,true,,345,0,1,1,null,0,0,0
+1789799753961,1,GET All Characters,200,OK,Thread Group 1-36,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799753963,1,POST Create Character,201,Created,Thread Group 1-36,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799753964,2,GET Character By Id,200,OK,Thread Group 1-36,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753966,1,PUT Update Character,200,OK,Thread Group 1-36,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799753968,1,DELETE Character,200,OK,Thread Group 1-36,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799753969,0,Debug Sampler,200,OK,Thread Group 1-36,text,true,,343,0,1,1,null,0,0,0
+1789799753969,2,GET All Characters,200,OK,Thread Group 1-36,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799753971,2,POST Create Character,201,Created,Thread Group 1-36,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799753973,2,GET Character By Id,200,OK,Thread Group 1-36,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799753975,2,PUT Update Character,200,OK,Thread Group 1-36,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799753977,2,DELETE Character,200,OK,Thread Group 1-36,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754330,0,Debug Sampler,200,OK,Thread Group 1-37,text,true,,277,0,1,1,null,0,0,0
+1789799754331,4,GET All Characters,200,OK,Thread Group 1-37,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799754335,2,POST Create Character,201,Created,Thread Group 1-37,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799754337,3,GET Character By Id,200,OK,Thread Group 1-37,text,true,,268,162,1,1,http://localhost:3001/character/4,3,0,0
+1789799754340,2,PUT Update Character,200,OK,Thread Group 1-37,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799754342,2,DELETE Character,200,OK,Thread Group 1-37,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754344,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799754344,0,Debug Sampler,200,OK,Thread Group 1-37,text,true,,346,0,1,1,null,0,0,0
+1789799754344,2,GET All Characters,200,OK,Thread Group 1-37,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799754346,2,POST Create Character,201,Created,Thread Group 1-37,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799754348,2,GET Character By Id,200,OK,Thread Group 1-37,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754350,2,PUT Update Character,200,OK,Thread Group 1-37,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799754352,1,DELETE Character,200,OK,Thread Group 1-37,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799754354,0,Debug Sampler,200,OK,Thread Group 1-37,text,true,,348,0,1,1,null,0,0,0
+1789799754354,2,GET All Characters,200,OK,Thread Group 1-37,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799754356,2,POST Create Character,201,Created,Thread Group 1-37,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799754358,2,GET Character By Id,200,OK,Thread Group 1-37,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754360,1,PUT Update Character,200,OK,Thread Group 1-37,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799754362,1,DELETE Character,200,OK,Thread Group 1-37,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799754364,0,Debug Sampler,200,OK,Thread Group 1-37,text,true,,344,0,1,1,null,0,0,0
+1789799754364,1,GET All Characters,200,OK,Thread Group 1-37,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799754365,2,POST Create Character,201,Created,Thread Group 1-37,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799754367,2,GET Character By Id,200,OK,Thread Group 1-37,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754369,2,PUT Update Character,200,OK,Thread Group 1-37,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799754371,1,DELETE Character,200,OK,Thread Group 1-37,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799754373,0,Debug Sampler,200,OK,Thread Group 1-37,text,true,,342,0,1,1,null,0,0,0
+1789799754373,1,GET All Characters,200,OK,Thread Group 1-37,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799754374,2,POST Create Character,201,Created,Thread Group 1-37,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799754377,1,GET Character By Id,200,OK,Thread Group 1-37,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799754378,2,PUT Update Character,200,OK,Thread Group 1-37,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799754380,2,DELETE Character,200,OK,Thread Group 1-37,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754730,0,Debug Sampler,200,OK,Thread Group 1-38,text,true,,278,0,1,1,null,0,0,0
+1789799754731,4,GET All Characters,200,OK,Thread Group 1-38,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,0
+1789799754735,2,POST Create Character,201,Created,Thread Group 1-38,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799754737,2,GET Character By Id,200,OK,Thread Group 1-38,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754739,2,PUT Update Character,200,OK,Thread Group 1-38,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799754741,2,DELETE Character,200,OK,Thread Group 1-38,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754743,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799754743,0,Debug Sampler,200,OK,Thread Group 1-38,text,true,,347,0,1,1,null,0,0,0
+1789799754743,2,GET All Characters,200,OK,Thread Group 1-38,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799754745,2,POST Create Character,201,Created,Thread Group 1-38,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799754747,2,GET Character By Id,200,OK,Thread Group 1-38,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754749,2,PUT Update Character,200,OK,Thread Group 1-38,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799754751,2,DELETE Character,200,OK,Thread Group 1-38,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754753,0,Debug Sampler,200,OK,Thread Group 1-38,text,true,,349,0,1,1,null,0,0,0
+1789799754753,1,GET All Characters,200,OK,Thread Group 1-38,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799754754,2,POST Create Character,201,Created,Thread Group 1-38,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799754756,2,GET Character By Id,200,OK,Thread Group 1-38,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754759,3,PUT Update Character,200,OK,Thread Group 1-38,text,true,,282,249,1,1,http://localhost:3001/character/4,3,0,0
+1789799754762,3,DELETE Character,200,OK,Thread Group 1-38,text,true,,293,184,1,1,http://localhost:3001/character/4,3,0,0
+1789799754765,0,Debug Sampler,200,OK,Thread Group 1-38,text,true,,345,0,1,1,null,0,0,0
+1789799754765,2,GET All Characters,200,OK,Thread Group 1-38,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799754767,2,POST Create Character,201,Created,Thread Group 1-38,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799754769,2,GET Character By Id,200,OK,Thread Group 1-38,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799754771,2,PUT Update Character,200,OK,Thread Group 1-38,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799754774,2,DELETE Character,200,OK,Thread Group 1-38,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799754776,0,Debug Sampler,200,OK,Thread Group 1-38,text,true,,343,0,1,1,null,0,0,0
+1789799754776,1,GET All Characters,200,OK,Thread Group 1-38,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799754777,2,POST Create Character,201,Created,Thread Group 1-38,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799754779,1,GET Character By Id,200,OK,Thread Group 1-38,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799754781,1,PUT Update Character,200,OK,Thread Group 1-38,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799754782,1,DELETE Character,200,OK,Thread Group 1-38,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799755127,0,Debug Sampler,200,OK,Thread Group 1-39,text,true,,278,0,1,1,null,0,0,0
+1789799755128,4,GET All Characters,200,OK,Thread Group 1-39,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799755132,2,POST Create Character,201,Created,Thread Group 1-39,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799755135,2,GET Character By Id,200,OK,Thread Group 1-39,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755137,2,PUT Update Character,200,OK,Thread Group 1-39,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755139,2,DELETE Character,200,OK,Thread Group 1-39,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755141,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799755142,0,Debug Sampler,200,OK,Thread Group 1-39,text,true,,347,0,1,1,null,0,0,0
+1789799755142,1,GET All Characters,200,OK,Thread Group 1-39,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799755143,2,POST Create Character,201,Created,Thread Group 1-39,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799755145,1,GET Character By Id,200,OK,Thread Group 1-39,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755147,1,PUT Update Character,200,OK,Thread Group 1-39,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799755149,1,DELETE Character,200,OK,Thread Group 1-39,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799755150,0,Debug Sampler,200,OK,Thread Group 1-39,text,true,,349,0,1,1,null,0,0,0
+1789799755151,1,GET All Characters,200,OK,Thread Group 1-39,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799755152,1,POST Create Character,201,Created,Thread Group 1-39,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799755154,1,GET Character By Id,200,OK,Thread Group 1-39,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755155,2,PUT Update Character,200,OK,Thread Group 1-39,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799755157,1,DELETE Character,200,OK,Thread Group 1-39,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799755158,0,Debug Sampler,200,OK,Thread Group 1-39,text,true,,345,0,1,1,null,0,0,0
+1789799755159,1,GET All Characters,200,OK,Thread Group 1-39,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799755160,1,POST Create Character,201,Created,Thread Group 1-39,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799755162,1,GET Character By Id,200,OK,Thread Group 1-39,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755163,2,PUT Update Character,200,OK,Thread Group 1-39,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799755165,2,DELETE Character,200,OK,Thread Group 1-39,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799755167,0,Debug Sampler,200,OK,Thread Group 1-39,text,true,,343,0,1,1,null,0,0,0
+1789799755167,2,GET All Characters,200,OK,Thread Group 1-39,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755169,1,POST Create Character,201,Created,Thread Group 1-39,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799755171,1,GET Character By Id,200,OK,Thread Group 1-39,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755172,2,PUT Update Character,200,OK,Thread Group 1-39,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755174,2,DELETE Character,200,OK,Thread Group 1-39,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755527,0,Debug Sampler,200,OK,Thread Group 1-40,text,true,,278,0,1,1,null,0,0,0
+1789799755528,3,GET All Characters,200,OK,Thread Group 1-40,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799755532,1,POST Create Character,201,Created,Thread Group 1-40,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799755534,1,GET Character By Id,200,OK,Thread Group 1-40,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755535,2,PUT Update Character,200,OK,Thread Group 1-40,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755537,2,DELETE Character,200,OK,Thread Group 1-40,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755539,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799755539,0,Debug Sampler,200,OK,Thread Group 1-40,text,true,,347,0,1,1,null,0,0,0
+1789799755539,2,GET All Characters,200,OK,Thread Group 1-40,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755541,2,POST Create Character,201,Created,Thread Group 1-40,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799755543,2,GET Character By Id,200,OK,Thread Group 1-40,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755545,2,PUT Update Character,200,OK,Thread Group 1-40,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799755547,2,DELETE Character,200,OK,Thread Group 1-40,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755549,0,Debug Sampler,200,OK,Thread Group 1-40,text,true,,349,0,1,1,null,0,0,0
+1789799755549,1,GET All Characters,200,OK,Thread Group 1-40,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799755551,1,POST Create Character,201,Created,Thread Group 1-40,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799755552,2,GET Character By Id,200,OK,Thread Group 1-40,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755554,1,PUT Update Character,200,OK,Thread Group 1-40,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799755555,2,DELETE Character,200,OK,Thread Group 1-40,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755557,0,Debug Sampler,200,OK,Thread Group 1-40,text,true,,345,0,1,1,null,0,0,0
+1789799755557,2,GET All Characters,200,OK,Thread Group 1-40,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755559,2,POST Create Character,201,Created,Thread Group 1-40,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799755561,2,GET Character By Id,200,OK,Thread Group 1-40,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755563,2,PUT Update Character,200,OK,Thread Group 1-40,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799755565,2,DELETE Character,200,OK,Thread Group 1-40,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755567,0,Debug Sampler,200,OK,Thread Group 1-40,text,true,,343,0,1,1,null,0,0,0
+1789799755567,2,GET All Characters,200,OK,Thread Group 1-40,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755569,2,POST Create Character,201,Created,Thread Group 1-40,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799755571,3,GET Character By Id,200,OK,Thread Group 1-40,text,true,,268,162,1,1,http://localhost:3001/character/4,3,0,0
+1789799755574,2,PUT Update Character,200,OK,Thread Group 1-40,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755576,2,DELETE Character,200,OK,Thread Group 1-40,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755926,0,Debug Sampler,200,OK,Thread Group 1-41,text,true,,278,0,1,1,null,0,0,0
+1789799755926,4,GET All Characters,200,OK,Thread Group 1-41,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799755930,2,POST Create Character,201,Created,Thread Group 1-41,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799755932,2,GET Character By Id,200,OK,Thread Group 1-41,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755934,2,PUT Update Character,200,OK,Thread Group 1-41,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755936,2,DELETE Character,200,OK,Thread Group 1-41,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755938,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799755938,0,Debug Sampler,200,OK,Thread Group 1-41,text,true,,347,0,1,1,null,0,0,0
+1789799755938,2,GET All Characters,200,OK,Thread Group 1-41,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755940,3,POST Create Character,201,Created,Thread Group 1-41,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799755943,1,GET Character By Id,200,OK,Thread Group 1-41,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755944,2,PUT Update Character,200,OK,Thread Group 1-41,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799755946,2,DELETE Character,200,OK,Thread Group 1-41,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755948,0,Debug Sampler,200,OK,Thread Group 1-41,text,true,,349,0,1,1,null,0,0,0
+1789799755948,2,GET All Characters,200,OK,Thread Group 1-41,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755950,2,POST Create Character,201,Created,Thread Group 1-41,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799755952,2,GET Character By Id,200,OK,Thread Group 1-41,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799755954,2,PUT Update Character,200,OK,Thread Group 1-41,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799755956,2,DELETE Character,200,OK,Thread Group 1-41,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755958,0,Debug Sampler,200,OK,Thread Group 1-41,text,true,,345,0,1,1,null,0,0,0
+1789799755958,2,GET All Characters,200,OK,Thread Group 1-41,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755960,1,POST Create Character,201,Created,Thread Group 1-41,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799755962,1,GET Character By Id,200,OK,Thread Group 1-41,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755963,2,PUT Update Character,200,OK,Thread Group 1-41,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799755965,2,DELETE Character,200,OK,Thread Group 1-41,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799755967,0,Debug Sampler,200,OK,Thread Group 1-41,text,true,,343,0,1,1,null,0,0,0
+1789799755967,2,GET All Characters,200,OK,Thread Group 1-41,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799755969,1,POST Create Character,201,Created,Thread Group 1-41,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799755971,1,GET Character By Id,200,OK,Thread Group 1-41,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799755973,2,PUT Update Character,200,OK,Thread Group 1-41,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799755975,3,DELETE Character,200,OK,Thread Group 1-41,text,true,,293,184,1,1,http://localhost:3001/character/4,3,0,0
+1789799756325,0,Debug Sampler,200,OK,Thread Group 1-42,text,true,,278,0,1,1,null,0,0,0
+1789799756326,5,GET All Characters,200,OK,Thread Group 1-42,text,true,,340,161,1,1,http://localhost:3001/characters,5,0,1
+1789799756331,2,POST Create Character,201,Created,Thread Group 1-42,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799756334,1,GET Character By Id,200,OK,Thread Group 1-42,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756336,2,PUT Update Character,200,OK,Thread Group 1-42,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799756338,2,DELETE Character,200,OK,Thread Group 1-42,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756340,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799756340,0,Debug Sampler,200,OK,Thread Group 1-42,text,true,,347,0,1,1,null,0,0,0
+1789799756340,2,GET All Characters,200,OK,Thread Group 1-42,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756342,1,POST Create Character,201,Created,Thread Group 1-42,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799756344,1,GET Character By Id,200,OK,Thread Group 1-42,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756346,1,PUT Update Character,200,OK,Thread Group 1-42,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799756347,2,DELETE Character,200,OK,Thread Group 1-42,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756349,0,Debug Sampler,200,OK,Thread Group 1-42,text,true,,349,0,1,1,null,0,0,0
+1789799756349,2,GET All Characters,200,OK,Thread Group 1-42,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756351,2,POST Create Character,201,Created,Thread Group 1-42,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799756353,1,GET Character By Id,200,OK,Thread Group 1-42,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756355,1,PUT Update Character,200,OK,Thread Group 1-42,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799756356,2,DELETE Character,200,OK,Thread Group 1-42,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756358,0,Debug Sampler,200,OK,Thread Group 1-42,text,true,,345,0,1,1,null,0,0,0
+1789799756358,2,GET All Characters,200,OK,Thread Group 1-42,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756360,1,POST Create Character,201,Created,Thread Group 1-42,text,true,,275,236,1,1,http://localhost:3001/character,1,0,0
+1789799756362,1,GET Character By Id,200,OK,Thread Group 1-42,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756363,2,PUT Update Character,200,OK,Thread Group 1-42,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799756365,2,DELETE Character,200,OK,Thread Group 1-42,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756367,0,Debug Sampler,200,OK,Thread Group 1-42,text,true,,343,0,1,1,null,0,0,0
+1789799756367,1,GET All Characters,200,OK,Thread Group 1-42,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799756368,2,POST Create Character,201,Created,Thread Group 1-42,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799756370,2,GET Character By Id,200,OK,Thread Group 1-42,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799756372,2,PUT Update Character,200,OK,Thread Group 1-42,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799756374,2,DELETE Character,200,OK,Thread Group 1-42,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756726,0,Debug Sampler,200,OK,Thread Group 1-43,text,true,,278,0,1,1,null,0,0,0
+1789799756726,4,GET All Characters,200,OK,Thread Group 1-43,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,2
+1789799756731,2,POST Create Character,201,Created,Thread Group 1-43,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799756733,1,GET Character By Id,200,OK,Thread Group 1-43,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756735,2,PUT Update Character,200,OK,Thread Group 1-43,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799756737,2,DELETE Character,200,OK,Thread Group 1-43,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756739,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799756739,0,Debug Sampler,200,OK,Thread Group 1-43,text,true,,347,0,1,1,null,0,0,0
+1789799756739,2,GET All Characters,200,OK,Thread Group 1-43,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756741,2,POST Create Character,201,Created,Thread Group 1-43,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799756743,2,GET Character By Id,200,OK,Thread Group 1-43,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799756745,2,PUT Update Character,200,OK,Thread Group 1-43,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799756747,1,DELETE Character,200,OK,Thread Group 1-43,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799756748,0,Debug Sampler,200,OK,Thread Group 1-43,text,true,,349,0,1,1,null,0,0,0
+1789799756748,2,GET All Characters,200,OK,Thread Group 1-43,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756750,2,POST Create Character,201,Created,Thread Group 1-43,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799756752,2,GET Character By Id,200,OK,Thread Group 1-43,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799756754,2,PUT Update Character,200,OK,Thread Group 1-43,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799756756,2,DELETE Character,200,OK,Thread Group 1-43,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756758,0,Debug Sampler,200,OK,Thread Group 1-43,text,true,,345,0,1,1,null,0,0,0
+1789799756758,2,GET All Characters,200,OK,Thread Group 1-43,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799756760,2,POST Create Character,201,Created,Thread Group 1-43,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799756763,1,GET Character By Id,200,OK,Thread Group 1-43,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799756764,2,PUT Update Character,200,OK,Thread Group 1-43,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799756766,2,DELETE Character,200,OK,Thread Group 1-43,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799756768,0,Debug Sampler,200,OK,Thread Group 1-43,text,true,,343,0,1,1,null,0,0,0
+1789799756768,1,GET All Characters,200,OK,Thread Group 1-43,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799756770,1,POST Create Character,201,Created,Thread Group 1-43,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799756771,2,GET Character By Id,200,OK,Thread Group 1-43,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799756774,1,PUT Update Character,200,OK,Thread Group 1-43,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799756775,2,DELETE Character,200,OK,Thread Group 1-43,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757126,0,Debug Sampler,200,OK,Thread Group 1-44,text,true,,278,0,1,1,null,0,0,0
+1789799757126,4,GET All Characters,200,OK,Thread Group 1-44,text,true,,340,161,1,1,http://localhost:3001/characters,4,0,1
+1789799757130,2,POST Create Character,201,Created,Thread Group 1-44,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799757133,1,GET Character By Id,200,OK,Thread Group 1-44,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799757135,1,PUT Update Character,200,OK,Thread Group 1-44,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799757137,1,DELETE Character,200,OK,Thread Group 1-44,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757138,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799757138,1,Debug Sampler,200,OK,Thread Group 1-44,text,true,,347,0,1,1,null,0,0,0
+1789799757139,1,GET All Characters,200,OK,Thread Group 1-44,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757140,2,POST Create Character,201,Created,Thread Group 1-44,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799757143,1,GET Character By Id,200,OK,Thread Group 1-44,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799757144,2,PUT Update Character,200,OK,Thread Group 1-44,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799757146,2,DELETE Character,200,OK,Thread Group 1-44,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757148,0,Debug Sampler,200,OK,Thread Group 1-44,text,true,,349,0,1,1,null,0,0,0
+1789799757148,2,GET All Characters,200,OK,Thread Group 1-44,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799757150,2,POST Create Character,201,Created,Thread Group 1-44,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799757152,1,GET Character By Id,200,OK,Thread Group 1-44,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799757153,2,PUT Update Character,200,OK,Thread Group 1-44,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799757155,2,DELETE Character,200,OK,Thread Group 1-44,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757157,0,Debug Sampler,200,OK,Thread Group 1-44,text,true,,345,0,1,1,null,0,0,0
+1789799757157,2,GET All Characters,200,OK,Thread Group 1-44,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799757159,2,POST Create Character,201,Created,Thread Group 1-44,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799757161,2,GET Character By Id,200,OK,Thread Group 1-44,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757163,2,PUT Update Character,200,OK,Thread Group 1-44,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799757165,1,DELETE Character,200,OK,Thread Group 1-44,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757166,0,Debug Sampler,200,OK,Thread Group 1-44,text,true,,343,0,1,1,null,0,0,0
+1789799757167,1,GET All Characters,200,OK,Thread Group 1-44,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757168,2,POST Create Character,201,Created,Thread Group 1-44,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799757170,2,GET Character By Id,200,OK,Thread Group 1-44,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757172,2,PUT Update Character,200,OK,Thread Group 1-44,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799757174,2,DELETE Character,200,OK,Thread Group 1-44,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757526,0,Debug Sampler,200,OK,Thread Group 1-45,text,true,,278,0,1,1,null,0,0,0
+1789799757527,3,GET All Characters,200,OK,Thread Group 1-45,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799757530,3,POST Create Character,201,Created,Thread Group 1-45,text,true,,273,234,1,1,http://localhost:3001/character,3,0,0
+1789799757533,2,GET Character By Id,200,OK,Thread Group 1-45,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757535,2,PUT Update Character,200,OK,Thread Group 1-45,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799757537,2,DELETE Character,200,OK,Thread Group 1-45,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757540,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799757540,0,Debug Sampler,200,OK,Thread Group 1-45,text,true,,347,0,1,1,null,0,0,0
+1789799757540,2,GET All Characters,200,OK,Thread Group 1-45,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799757542,2,POST Create Character,201,Created,Thread Group 1-45,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799757544,2,GET Character By Id,200,OK,Thread Group 1-45,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757546,2,PUT Update Character,200,OK,Thread Group 1-45,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799757548,2,DELETE Character,200,OK,Thread Group 1-45,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757550,0,Debug Sampler,200,OK,Thread Group 1-45,text,true,,349,0,1,1,null,0,0,0
+1789799757550,2,GET All Characters,200,OK,Thread Group 1-45,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799757552,2,POST Create Character,201,Created,Thread Group 1-45,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799757554,2,GET Character By Id,200,OK,Thread Group 1-45,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757556,2,PUT Update Character,200,OK,Thread Group 1-45,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799757558,1,DELETE Character,200,OK,Thread Group 1-45,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757560,0,Debug Sampler,200,OK,Thread Group 1-45,text,true,,345,0,1,1,null,0,0,0
+1789799757560,1,GET All Characters,200,OK,Thread Group 1-45,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757561,2,POST Create Character,201,Created,Thread Group 1-45,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799757563,2,GET Character By Id,200,OK,Thread Group 1-45,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757565,2,PUT Update Character,200,OK,Thread Group 1-45,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799757567,1,DELETE Character,200,OK,Thread Group 1-45,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757568,0,Debug Sampler,200,OK,Thread Group 1-45,text,true,,343,0,1,1,null,0,0,0
+1789799757569,1,GET All Characters,200,OK,Thread Group 1-45,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757570,2,POST Create Character,201,Created,Thread Group 1-45,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799757572,2,GET Character By Id,200,OK,Thread Group 1-45,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757574,1,PUT Update Character,200,OK,Thread Group 1-45,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799757576,1,DELETE Character,200,OK,Thread Group 1-45,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757925,0,Debug Sampler,200,OK,Thread Group 1-46,text,true,,278,0,1,1,null,0,0,0
+1789799757925,3,GET All Characters,200,OK,Thread Group 1-46,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799757928,2,POST Create Character,201,Created,Thread Group 1-46,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799757930,2,GET Character By Id,200,OK,Thread Group 1-46,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757932,2,PUT Update Character,200,OK,Thread Group 1-46,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799757934,2,DELETE Character,200,OK,Thread Group 1-46,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757936,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799757936,0,Debug Sampler,200,OK,Thread Group 1-46,text,true,,347,0,1,1,null,0,0,0
+1789799757937,1,GET All Characters,200,OK,Thread Group 1-46,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757938,2,POST Create Character,201,Created,Thread Group 1-46,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799757941,1,GET Character By Id,200,OK,Thread Group 1-46,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799757942,2,PUT Update Character,200,OK,Thread Group 1-46,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799757944,2,DELETE Character,200,OK,Thread Group 1-46,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799757946,0,Debug Sampler,200,OK,Thread Group 1-46,text,true,,349,0,1,1,null,0,0,0
+1789799757947,1,GET All Characters,200,OK,Thread Group 1-46,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757948,2,POST Create Character,201,Created,Thread Group 1-46,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799757950,2,GET Character By Id,200,OK,Thread Group 1-46,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757952,2,PUT Update Character,200,OK,Thread Group 1-46,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799757954,1,DELETE Character,200,OK,Thread Group 1-46,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757956,0,Debug Sampler,200,OK,Thread Group 1-46,text,true,,345,0,1,1,null,0,0,0
+1789799757956,1,GET All Characters,200,OK,Thread Group 1-46,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799757957,2,POST Create Character,201,Created,Thread Group 1-46,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799757959,2,GET Character By Id,200,OK,Thread Group 1-46,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799757961,1,PUT Update Character,200,OK,Thread Group 1-46,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799757963,1,DELETE Character,200,OK,Thread Group 1-46,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799757964,0,Debug Sampler,200,OK,Thread Group 1-46,text,true,,343,0,1,1,null,0,0,0
+1789799757964,2,GET All Characters,200,OK,Thread Group 1-46,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799757966,2,POST Create Character,201,Created,Thread Group 1-46,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799757968,1,GET Character By Id,200,OK,Thread Group 1-46,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799757970,1,PUT Update Character,200,OK,Thread Group 1-46,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799757971,2,DELETE Character,200,OK,Thread Group 1-46,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758324,0,Debug Sampler,200,OK,Thread Group 1-47,text,true,,278,0,1,1,null,0,0,0
+1789799758325,3,GET All Characters,200,OK,Thread Group 1-47,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799758329,2,POST Create Character,201,Created,Thread Group 1-47,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799758331,2,GET Character By Id,200,OK,Thread Group 1-47,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799758333,2,PUT Update Character,200,OK,Thread Group 1-47,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799758335,2,DELETE Character,200,OK,Thread Group 1-47,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758337,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799758337,0,Debug Sampler,200,OK,Thread Group 1-47,text,true,,347,0,1,1,null,0,0,0
+1789799758337,2,GET All Characters,200,OK,Thread Group 1-47,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799758339,2,POST Create Character,201,Created,Thread Group 1-47,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799758341,2,GET Character By Id,200,OK,Thread Group 1-47,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799758343,2,PUT Update Character,200,OK,Thread Group 1-47,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799758345,2,DELETE Character,200,OK,Thread Group 1-47,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758347,0,Debug Sampler,200,OK,Thread Group 1-47,text,true,,349,0,1,1,null,0,0,0
+1789799758347,2,GET All Characters,200,OK,Thread Group 1-47,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799758349,2,POST Create Character,201,Created,Thread Group 1-47,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799758351,1,GET Character By Id,200,OK,Thread Group 1-47,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799758353,1,PUT Update Character,200,OK,Thread Group 1-47,text,true,,282,249,1,1,http://localhost:3001/character/4,1,0,0
+1789799758354,2,DELETE Character,200,OK,Thread Group 1-47,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758357,0,Debug Sampler,200,OK,Thread Group 1-47,text,true,,345,0,1,1,null,0,0,0
+1789799758357,1,GET All Characters,200,OK,Thread Group 1-47,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799758359,2,POST Create Character,201,Created,Thread Group 1-47,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799758361,1,GET Character By Id,200,OK,Thread Group 1-47,text,true,,270,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799758362,2,PUT Update Character,200,OK,Thread Group 1-47,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799758364,2,DELETE Character,200,OK,Thread Group 1-47,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758366,0,Debug Sampler,200,OK,Thread Group 1-47,text,true,,343,0,1,1,null,0,0,0
+1789799758366,2,GET All Characters,200,OK,Thread Group 1-47,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799758368,1,POST Create Character,201,Created,Thread Group 1-47,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799758370,1,GET Character By Id,200,OK,Thread Group 1-47,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799758371,2,PUT Update Character,200,OK,Thread Group 1-47,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799758373,2,DELETE Character,200,OK,Thread Group 1-47,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758721,1,Debug Sampler,200,OK,Thread Group 1-48,text,true,,278,0,1,1,null,0,0,0
+1789799758722,3,GET All Characters,200,OK,Thread Group 1-48,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,1
+1789799758725,2,POST Create Character,201,Created,Thread Group 1-48,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799758728,1,GET Character By Id,200,OK,Thread Group 1-48,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799758729,2,PUT Update Character,200,OK,Thread Group 1-48,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799758731,2,DELETE Character,200,OK,Thread Group 1-48,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758733,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799758733,0,Debug Sampler,200,OK,Thread Group 1-48,text,true,,347,0,1,1,null,0,0,0
+1789799758733,2,GET All Characters,200,OK,Thread Group 1-48,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799758735,2,POST Create Character,201,Created,Thread Group 1-48,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799758737,1,GET Character By Id,200,OK,Thread Group 1-48,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799758738,2,PUT Update Character,200,OK,Thread Group 1-48,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799758740,2,DELETE Character,200,OK,Thread Group 1-48,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758742,0,Debug Sampler,200,OK,Thread Group 1-48,text,true,,349,0,1,1,null,0,0,0
+1789799758742,1,GET All Characters,200,OK,Thread Group 1-48,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799758743,2,POST Create Character,201,Created,Thread Group 1-48,text,true,,279,240,1,1,http://localhost:3001/character,2,0,0
+1789799758745,2,GET Character By Id,200,OK,Thread Group 1-48,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799758747,2,PUT Update Character,200,OK,Thread Group 1-48,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799758749,2,DELETE Character,200,OK,Thread Group 1-48,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758751,0,Debug Sampler,200,OK,Thread Group 1-48,text,true,,345,0,1,1,null,0,0,0
+1789799758751,2,GET All Characters,200,OK,Thread Group 1-48,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799758753,2,POST Create Character,201,Created,Thread Group 1-48,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799758755,2,GET Character By Id,200,OK,Thread Group 1-48,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799758757,1,PUT Update Character,200,OK,Thread Group 1-48,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799758759,2,DELETE Character,200,OK,Thread Group 1-48,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799758761,0,Debug Sampler,200,OK,Thread Group 1-48,text,true,,343,0,1,1,null,0,0,0
+1789799758761,1,GET All Characters,200,OK,Thread Group 1-48,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799758763,1,POST Create Character,201,Created,Thread Group 1-48,text,true,,273,234,1,1,http://localhost:3001/character,1,0,0
+1789799758764,2,GET Character By Id,200,OK,Thread Group 1-48,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799758766,2,PUT Update Character,200,OK,Thread Group 1-48,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799758768,1,DELETE Character,200,OK,Thread Group 1-48,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799759122,0,Debug Sampler,200,OK,Thread Group 1-49,text,true,,278,0,1,1,null,0,0,0
+1789799759123,6,GET All Characters,200,OK,Thread Group 1-49,text,true,,340,161,1,1,http://localhost:3001/characters,6,0,0
+1789799759129,2,POST Create Character,201,Created,Thread Group 1-49,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799759131,1,GET Character By Id,200,OK,Thread Group 1-49,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799759132,2,PUT Update Character,200,OK,Thread Group 1-49,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799759134,2,DELETE Character,200,OK,Thread Group 1-49,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799759136,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799759136,0,Debug Sampler,200,OK,Thread Group 1-49,text,true,,347,0,1,1,null,0,0,0
+1789799759136,2,GET All Characters,200,OK,Thread Group 1-49,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799759138,1,POST Create Character,201,Created,Thread Group 1-49,text,true,,277,238,1,1,http://localhost:3001/character,1,0,0
+1789799759140,1,GET Character By Id,200,OK,Thread Group 1-49,text,true,,272,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799759141,2,PUT Update Character,200,OK,Thread Group 1-49,text,true,,280,247,1,1,http://localhost:3001/character/4,2,0,0
+1789799759143,2,DELETE Character,200,OK,Thread Group 1-49,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799759145,0,Debug Sampler,200,OK,Thread Group 1-49,text,true,,349,0,1,1,null,0,0,0
+1789799759145,1,GET All Characters,200,OK,Thread Group 1-49,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799759147,1,POST Create Character,201,Created,Thread Group 1-49,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799759149,1,GET Character By Id,200,OK,Thread Group 1-49,text,true,,274,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799759150,2,PUT Update Character,200,OK,Thread Group 1-49,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799759152,2,DELETE Character,200,OK,Thread Group 1-49,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799759154,0,Debug Sampler,200,OK,Thread Group 1-49,text,true,,345,0,1,1,null,0,0,0
+1789799759154,1,GET All Characters,200,OK,Thread Group 1-49,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799759155,2,POST Create Character,201,Created,Thread Group 1-49,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799759157,2,GET Character By Id,200,OK,Thread Group 1-49,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759159,2,PUT Update Character,200,OK,Thread Group 1-49,text,true,,278,245,1,1,http://localhost:3001/character/4,2,0,0
+1789799759161,2,DELETE Character,200,OK,Thread Group 1-49,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799759163,0,Debug Sampler,200,OK,Thread Group 1-49,text,true,,343,0,1,1,null,0,0,0
+1789799759163,1,GET All Characters,200,OK,Thread Group 1-49,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799759164,2,POST Create Character,201,Created,Thread Group 1-49,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799759166,2,GET Character By Id,200,OK,Thread Group 1-49,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759168,1,PUT Update Character,200,OK,Thread Group 1-49,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799759169,2,DELETE Character,200,OK,Thread Group 1-49,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799759521,0,Debug Sampler,200,OK,Thread Group 1-50,text,true,,278,0,1,1,null,0,0,0
+1789799759522,3,GET All Characters,200,OK,Thread Group 1-50,text,true,,340,161,1,1,http://localhost:3001/characters,3,0,0
+1789799759525,2,POST Create Character,201,Created,Thread Group 1-50,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799759527,2,GET Character By Id,200,OK,Thread Group 1-50,text,true,,268,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759529,2,PUT Update Character,200,OK,Thread Group 1-50,text,true,,276,243,1,1,http://localhost:3001/character/4,2,0,0
+1789799759531,2,DELETE Character,200,OK,Thread Group 1-50,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0
+1789799759533,0,Character CRUD flow,200,"Number of samples in transaction : 0, number of failing samples : 0",,,true,,0,0,0,0,null,0,0,0
+1789799759533,0,Debug Sampler,200,OK,Thread Group 1-50,text,true,,347,0,1,1,null,0,0,0
+1789799759533,2,GET All Characters,200,OK,Thread Group 1-50,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799759535,2,POST Create Character,201,Created,Thread Group 1-50,text,true,,277,238,1,1,http://localhost:3001/character,2,0,0
+1789799759537,2,GET Character By Id,200,OK,Thread Group 1-50,text,true,,272,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759539,1,PUT Update Character,200,OK,Thread Group 1-50,text,true,,280,247,1,1,http://localhost:3001/character/4,1,0,0
+1789799759541,1,DELETE Character,200,OK,Thread Group 1-50,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799759542,0,Debug Sampler,200,OK,Thread Group 1-50,text,true,,349,0,1,1,null,0,0,0
+1789799759542,2,GET All Characters,200,OK,Thread Group 1-50,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799759545,1,POST Create Character,201,Created,Thread Group 1-50,text,true,,279,240,1,1,http://localhost:3001/character,1,0,0
+1789799759546,2,GET Character By Id,200,OK,Thread Group 1-50,text,true,,274,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759548,2,PUT Update Character,200,OK,Thread Group 1-50,text,true,,282,249,1,1,http://localhost:3001/character/4,2,0,0
+1789799759550,1,DELETE Character,200,OK,Thread Group 1-50,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799759552,0,Debug Sampler,200,OK,Thread Group 1-50,text,true,,345,0,1,1,null,0,0,0
+1789799759552,2,GET All Characters,200,OK,Thread Group 1-50,text,true,,340,161,1,1,http://localhost:3001/characters,2,0,0
+1789799759554,2,POST Create Character,201,Created,Thread Group 1-50,text,true,,275,236,1,1,http://localhost:3001/character,2,0,0
+1789799759556,2,GET Character By Id,200,OK,Thread Group 1-50,text,true,,270,162,1,1,http://localhost:3001/character/4,2,0,0
+1789799759558,2,PUT Update Character,200,OK,Thread Group 1-50,text,true,,278,245,1,1,http://localhost:3001/character/4,1,0,0
+1789799759560,1,DELETE Character,200,OK,Thread Group 1-50,text,true,,293,184,1,1,http://localhost:3001/character/4,1,0,0
+1789799759562,0,Debug Sampler,200,OK,Thread Group 1-50,text,true,,343,0,1,1,null,0,0,0
+1789799759562,1,GET All Characters,200,OK,Thread Group 1-50,text,true,,340,161,1,1,http://localhost:3001/characters,1,0,0
+1789799759563,2,POST Create Character,201,Created,Thread Group 1-50,text,true,,273,234,1,1,http://localhost:3001/character,2,0,0
+1789799759565,1,GET Character By Id,200,OK,Thread Group 1-50,text,true,,268,162,1,1,http://localhost:3001/character/4,1,0,0
+1789799759567,1,PUT Update Character,200,OK,Thread Group 1-50,text,true,,276,243,1,1,http://localhost:3001/character/4,1,0,0
+1789799759568,2,DELETE Character,200,OK,Thread Group 1-50,text,true,,293,184,1,1,http://localhost:3001/character/4,2,0,0

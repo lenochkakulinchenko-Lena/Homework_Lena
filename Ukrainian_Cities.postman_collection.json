@@ -1,0 +1,366 @@
+{
+	"info": {
+		"_postman_id": "b7e1f2a0-6c1a-4e2b-9e2d-ukr-cities-hw16-v2",
+		"name": "ДЗ 16.1 - Ukrainian Cities GraphQL API",
+		"description": "Тести до GraphQL API Ukrainian Cities (https://graphql-ukrainian-cities.hillel.it/graphql), побудовані на реальній схемі, підтвердженій через GraphiQL Docs.\n\nСхема:\n- Query.getAllCities: [CityAbstract]\n- Query.getCitiesByIds(in: [ID!]): [CityAbstract]\n- Query.getCityByRangeId(filter: CityRangeFilter!): [CityAbstract]\n- CityRangeFilter { minId: Int!, maxId: Int! }\n- CityAbstract { id: ID!, name: String!, square: Float!, description: String! }\n- Mutation.addCity(name: String!, square: Float!, description: String!): CityAbstract\n\nПорядок виконання ВАЖЛИВИЙ (запускати як колекцію / Collection Runner, 1 → 2 → 3 → 4):\n1. Get All Cities — отримує всі міста, рахує середню площу (square), обирає 4 випадкові id, визначає min/max серед них.\n2. Get Descriptions (4 ids, 1 запит) — getCitiesByIds(in: [id1..id4]) одним запитом.\n3. Get Cities In Range — getCityByRangeId(filter: {minId, maxId}) з кроку 1.\n4. Create New City — addCity з випадковим ім'ям, площею = середній площі з кроку 1, і випадковим description.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{ "key": "baseUrl", "value": "https://graphql-ukrainian-cities.hillel.it", "type": "string" },
+		{ "key": "id1", "value": "", "type": "string" },
+		{ "key": "id2", "value": "", "type": "string" },
+		{ "key": "id3", "value": "", "type": "string" },
+		{ "key": "id4", "value": "", "type": "string" },
+		{ "key": "minId", "value": "", "type": "string" },
+		{ "key": "maxId", "value": "", "type": "string" },
+		{ "key": "avgSquare", "value": "", "type": "string" },
+		{ "key": "randomCityName", "value": "", "type": "string" },
+		{ "key": "randomDescription", "value": "", "type": "string" }
+	],
+	"item": [
+		{
+			"name": "1. Get All Cities",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {",
+							"    pm.response.to.have.status(200);",
+							"});",
+							"",
+							"const jsonData = pm.response.json();",
+							"",
+							"pm.test(\"Response has no GraphQL errors\", function () {",
+							"    pm.expect(jsonData.errors).to.be.undefined;",
+							"});",
+							"",
+							"pm.test(\"Response contains a non-empty getAllCities array\", function () {",
+							"    pm.expect(jsonData.data).to.have.property('getAllCities');",
+							"    pm.expect(jsonData.data.getAllCities).to.be.an('array');",
+							"    pm.expect(jsonData.data.getAllCities.length).to.be.above(0);",
+							"});",
+							"",
+							"const cities = jsonData.data.getAllCities;",
+							"",
+							"pm.test(\"Every city has id, name and square\", function () {",
+							"    cities.forEach((c) => {",
+							"        pm.expect(c).to.have.property('id');",
+							"        pm.expect(c).to.have.property('name');",
+							"        pm.expect(c).to.have.property('square');",
+							"    });",
+							"});",
+							"",
+							"pm.test(\"There are at least 4 cities to sample from\", function () {",
+							"    pm.expect(cities.length).to.be.at.least(4);",
+							"});",
+							"",
+							"// --- Pick 4 random UNIQUE cities ---",
+							"function getRandomUniqueItems(arr, n) {",
+							"    const shuffled = [...arr].sort(() => 0.5 - Math.random());",
+							"    return shuffled.slice(0, n);",
+							"}",
+							"",
+							"const randomCities = getRandomUniqueItems(cities, 4);",
+							"randomCities.forEach((city, index) => {",
+							"    pm.collectionVariables.set(`id${index + 1}`, city.id);",
+							"});",
+							"",
+							"console.log('Randomly selected city IDs:', randomCities.map(c => c.id));",
+							"",
+							"// --- Min & max id among the 4 randomly selected cities ---",
+							"const numericIds = randomCities.map(c => Number(c.id));",
+							"",
+							"pm.test(\"Random IDs are valid numbers\", function () {",
+							"    numericIds.forEach(id => pm.expect(id).to.not.be.NaN);",
+							"});",
+							"",
+							"const minId = Math.min(...numericIds);",
+							"const maxId = Math.max(...numericIds);",
+							"pm.collectionVariables.set('minId', minId);",
+							"pm.collectionVariables.set('maxId', maxId);",
+							"",
+							"// --- Average square (area) across ALL cities ---",
+							"const totalSquare = cities.reduce((sum, c) => sum + Number(c.square), 0);",
+							"const avgSquare = totalSquare / cities.length;",
+							"pm.collectionVariables.set('avgSquare', avgSquare.toFixed(2));",
+							"",
+							"pm.test(\"Average square was calculated and is a positive number\", function () {",
+							"    pm.expect(avgSquare).to.be.above(0);",
+							"});",
+							"",
+							"console.log('Average square of all cities:', avgSquare);",
+							"console.log('minId:', minId, 'maxId:', maxId);"
+						]
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "query GetAllCities {\n  getAllCities {\n    id\n    name\n    square\n  }\n}",
+						"variables": "{}"
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/graphql",
+					"host": ["{{baseUrl}}"],
+					"path": ["graphql"]
+				},
+				"description": "Отримати всі міста через getAllCities. Скрипт тесту обирає 4 випадкових унікальних id, рахує середню площу (square) всіх міст та визначає min/max серед 4 обраних id."
+			},
+			"response": []
+		},
+		{
+			"name": "2. Get Descriptions (4 ids, 1 request)",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"const ids = ['id1', 'id2', 'id3', 'id4'].map(k => pm.collectionVariables.get(k));",
+							"",
+							"pm.test('4 ids are available from step 1', function () {",
+							"    ids.forEach(id => pm.expect(id).to.not.be.oneOf([undefined, '']));",
+							"});",
+							"",
+							"console.log('Using ids for getCitiesByIds request:', ids);"
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {",
+							"    pm.response.to.have.status(200);",
+							"});",
+							"",
+							"const jsonData = pm.response.json();",
+							"",
+							"pm.test(\"Response has no GraphQL errors\", function () {",
+							"    pm.expect(jsonData.errors).to.be.undefined;",
+							"});",
+							"",
+							"pm.test(\"Response contains getCitiesByIds array of 4 cities\", function () {",
+							"    pm.expect(jsonData.data).to.have.property('getCitiesByIds');",
+							"    pm.expect(jsonData.data.getCitiesByIds).to.be.an('array');",
+							"    pm.expect(jsonData.data.getCitiesByIds.length).to.eql(4);",
+							"});",
+							"",
+							"const expectedIds = ['id1', 'id2', 'id3', 'id4'].map(k => pm.collectionVariables.get(k));",
+							"const returnedIds = jsonData.data.getCitiesByIds.map(c => String(c.id));",
+							"",
+							"pm.test(\"Returned cities match the 4 requested ids\", function () {",
+							"    expectedIds.forEach((id) => {",
+							"        pm.expect(returnedIds).to.include(String(id));",
+							"    });",
+							"});",
+							"",
+							"pm.test(\"Every returned city has a non-empty description\", function () {",
+							"    jsonData.data.getCitiesByIds.forEach((c) => {",
+							"        pm.expect(c).to.have.property('description');",
+							"        pm.expect(c.description).to.not.be.null;",
+							"    });",
+							"});",
+							"",
+							"console.log('Descriptions received:', JSON.stringify(jsonData.data.getCitiesByIds, null, 2));"
+						]
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "query GetDescriptions($ids: [ID]!) {\n  getCitiesByIds(in: $ids) {\n    id\n    ... on City {\n      description\n    }\n  }\n}",
+						"variables": "{\n  \"ids\": [\"{{id1}}\", \"{{id2}}\", \"{{id3}}\", \"{{id4}}\"]\n}"
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/graphql",
+					"host": ["{{baseUrl}}"],
+					"path": ["graphql"]
+				},
+				"description": "Один запит getCitiesByIds(in: [id1..id4]), що отримує description для 4 id, знайдених у запиті 1."
+			},
+			"response": []
+		},
+		{
+			"name": "3. Get Cities In Range",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"const minId = pm.collectionVariables.get('minId');",
+							"const maxId = pm.collectionVariables.get('maxId');",
+							"",
+							"pm.test('minId and maxId are available from step 1', function () {",
+							"    pm.expect(minId).to.not.be.oneOf([undefined, '']);",
+							"    pm.expect(maxId).to.not.be.oneOf([undefined, '']);",
+							"});"
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {",
+							"    pm.response.to.have.status(200);",
+							"});",
+							"",
+							"const jsonData = pm.response.json();",
+							"",
+							"pm.test(\"Response has no GraphQL errors\", function () {",
+							"    pm.expect(jsonData.errors).to.be.undefined;",
+							"});",
+							"",
+							"pm.test(\"Response contains a non-empty getCityByRangeId array\", function () {",
+							"    pm.expect(jsonData.data).to.have.property('getCityByRangeId');",
+							"    pm.expect(jsonData.data.getCityByRangeId).to.be.an('array');",
+							"    pm.expect(jsonData.data.getCityByRangeId.length).to.be.above(0);",
+							"});",
+							"",
+							"const minId = Number(pm.collectionVariables.get('minId'));",
+							"const maxId = Number(pm.collectionVariables.get('maxId'));",
+							"const citiesInRange = jsonData.data.getCityByRangeId;",
+							"",
+							"pm.test(\"All returned cities have id within [minId, maxId]\", function () {",
+							"    citiesInRange.forEach((city) => {",
+							"        const id = Number(city.id);",
+							"        pm.expect(id).to.be.at.least(minId);",
+							"        pm.expect(id).to.be.at.most(maxId);",
+							"    });",
+							"});",
+							"",
+							"console.log('Cities in range:', citiesInRange.map(c => c.id));"
+						]
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "query GetCitiesInRange($filter: CityRangeFilter!) {\n  getCityByRangeId(filter: $filter) {\n    id\n    name\n    square\n  }\n}",
+						"variables": "{\n  \"filter\": {\n    \"minId\": {{minId}},\n    \"maxId\": {{maxId}}\n  }\n}"
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/graphql",
+					"host": ["{{baseUrl}}"],
+					"path": ["graphql"]
+				},
+				"description": "Отримати міста в діапазоні [minId; maxId] через getCityByRangeId(filter: CityRangeFilter!), визначеному серед 4 випадкових id з запиту 1."
+			},
+			"response": []
+		},
+		{
+			"name": "4. Create New City",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"const randomSuffix = Math.random().toString(36).substring(2, 8);",
+							"const randomName = `TestCity_${randomSuffix}`;",
+							"pm.collectionVariables.set('randomCityName', randomName);",
+							"",
+							"const randomDescription = `Auto-generated test city created by Postman at ${new Date().toISOString()}`;",
+							"pm.collectionVariables.set('randomDescription', randomDescription);",
+							"",
+							"const avgSquare = pm.collectionVariables.get('avgSquare');",
+							"pm.test('avgSquare is available from step 1', function () {",
+							"    pm.expect(avgSquare).to.not.be.oneOf([undefined, '']);",
+							"});",
+							"",
+							"console.log('Creating city:', randomName, 'square:', avgSquare);"
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {",
+							"    pm.response.to.have.status(200);",
+							"});",
+							"",
+							"const jsonData = pm.response.json();",
+							"",
+							"pm.test(\"Response has no GraphQL errors\", function () {",
+							"    pm.expect(jsonData.errors).to.be.undefined;",
+							"});",
+							"",
+							"pm.test(\"Created city is returned with an id\", function () {",
+							"    pm.expect(jsonData.data).to.have.property('addCity');",
+							"    pm.expect(jsonData.data.addCity).to.have.property('id');",
+							"    pm.expect(jsonData.data.addCity.id).to.not.be.null;",
+							"});",
+							"",
+							"const expectedName = pm.collectionVariables.get('randomCityName');",
+							"const expectedSquare = Number(pm.collectionVariables.get('avgSquare'));",
+							"const expectedDescription = pm.collectionVariables.get('randomDescription');",
+							"",
+							"pm.test(\"Created city has the expected random name\", function () {",
+							"    pm.expect(jsonData.data.addCity.name).to.eql(expectedName);",
+							"});",
+							"",
+							"pm.test(\"Created city square equals average square from step 1\", function () {",
+							"    pm.expect(Number(jsonData.data.addCity.square)).to.be.closeTo(expectedSquare, 0.01);",
+							"});",
+							"",
+							"pm.test(\"Created city has the expected description\", function () {",
+							"    pm.expect(jsonData.data.addCity.description).to.eql(expectedDescription);",
+							"});",
+							"",
+							"console.log('Created city:', JSON.stringify(jsonData.data.addCity, null, 2));"
+						]
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{ "key": "Content-Type", "value": "application/json" }
+				],
+				"body": {
+					"mode": "graphql",
+					"graphql": {
+						"query": "mutation AddCity($name: String!, $square: Float!, $description: String!) {\n  addCity(name: $name, square: $square, description: $description) {\n    id\n    name\n    square\n    ... on City {\n      description\n    }\n  }\n}",
+						"variables": "{\n  \"name\": \"{{randomCityName}}\",\n  \"square\": {{avgSquare}},\n  \"description\": \"{{randomDescription}}\"\n}"
+					}
+				},
+				"url": {
+					"raw": "{{baseUrl}}/graphql",
+					"host": ["{{baseUrl}}"],
+					"path": ["graphql"]
+				},
+				"description": "Створити нове місто через addCity з випадковим ім'ям, площею = середній площі всіх міст (з запиту 1), та випадковим description (обов'язкове поле схеми)."
+			},
+			"response": []
+		}
+	]
+}
